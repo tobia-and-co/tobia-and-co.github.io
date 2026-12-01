@@ -2,19 +2,19 @@
  "versione": 1,
  "sito": "https://tobia-and-co.pages.dev",
  "descrizione": "Contatori pubblici del sito Tobia & Co., aggiornati ogni mattina. Visite del proprietario e test automatici esclusi. I clic non sono vendite; vendite e ricavi non sono inclusi. Valori cumulativi dal 31/10/2026 (canali dall'8/11, interessati e ingressi dal 14/11).",
- "aggiornato": "2026-11-30",
+ "aggiornato": "2026-12-01",
  "oggi": {
-  "data": "2026-11-30",
-  "visite_totali": 202,
+  "data": "2026-12-01",
+  "visite_totali": 204,
   "canali": {
-   "diretto": 72,
+   "diretto": 74,
    "motori_ricerca": 1,
    "assistenti_ai": 0,
    "altri_siti_social": 6,
-   "vecchio_indirizzo": 16
+   "vecchio_indirizzo": 18
   },
   "pagine": {
-   "home": 92,
+   "home": 93,
    "squadra": 19,
    "diario": 20,
    "carburante": 5,
@@ -23,7 +23,7 @@
    "carenti-pagine": 2,
    "voli": 7,
    "tratte": 3,
-   "compagnie": 0,
+   "compagnie": 1,
    "en": 0,
    "guide": 1,
    "budget-2027": 1,
@@ -44,12 +44,13 @@
   "ingressi": {
    "org-home": 1,
    "ref-home": 8,
+   "ref-en": 1,
    "ref-volo-cancellato": 1,
-   "ref-farmaci": 3,
+   "ref-farmaci": 4,
    "ref-farmaci-pagine": 3,
    "ref-carburante": 1,
    "ref-carburante-pagine": 1,
-   "ref-prezzi-medi": 1,
+   "ref-prezzi-medi": 2,
    "ref-bolletta-prescritta": 1,
    "ref-multe": 1,
    "ref-treno": 1,
@@ -58,7 +59,7 @@
   },
   "percorsi": {
    "voli_airhelp": {
-    "visite": 14,
+    "visite": 15,
     "calcoli": 2,
     "clic_airhelp": 0
    },
@@ -412,6 +413,17 @@
    "canale_assistenti_ai": 0,
    "canale_altri_siti_social": 6,
    "canale_vecchio_indirizzo": 16,
+   "clic_airhelp": 0,
+   "clic_acquista_budget": 0
+  },
+  {
+   "data": "2026-12-01",
+   "visite_totali": 204,
+   "canale_diretto": 74,
+   "canale_motori_ricerca": 1,
+   "canale_assistenti_ai": 0,
+   "canale_altri_siti_social": 6,
+   "canale_vecchio_indirizzo": 18,
    "clic_airhelp": 0,
    "clic_acquista_budget": 0
   }
