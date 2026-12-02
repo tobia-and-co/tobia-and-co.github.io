@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-01",
+ "aggiornato": "2026-12-02",
  "fonte": "Ministero delle Infrastrutture e dei Trasporti – Osservatorio sui conflitti sindacali",
  "url": "https://scioperi.mit.gov.it/mit2/public/scioperi",
  "scioperi": [
@@ -275,6 +275,38 @@
   {
    "inizio": "2027-01-10",
    "fine": "2027-01-10",
+   "sindacati": "ASSEMBLEA NAZIONALE LAVORATORI MANUTENZIONE INFRASTRUTTURA RFI",
+   "settore": "Ferroviario",
+   "categoria": "PERSONALE SOC. RFI IMPIANTI MANUTENZIONE INFRASTRUTTURE",
+   "modalita": "24 ORE",
+   "rilevanza": "Nazionale",
+   "regione": "Italia",
+   "provincia": "Tutte",
+   "note": "",
+   "viaggio": "treni",
+   "giorni": [
+    "2027-01-10"
+   ]
+  },
+  {
+   "inizio": "2027-01-10",
+   "fine": "2027-01-10",
+   "sindacati": "COBAS LAVORO PRIVATO/COORDINAMENTO FERROVIERI",
+   "settore": "Ferroviario",
+   "categoria": "PERSONALE SOC. RFI IMPIANTI MANUTENZIONE INFRASTRUTTURE",
+   "modalita": "24 ORE",
+   "rilevanza": "Nazionale",
+   "regione": "Italia",
+   "provincia": "Tutte",
+   "note": "",
+   "viaggio": "treni",
+   "giorni": [
+    "2027-01-10"
+   ]
+  },
+  {
+   "inizio": "2027-01-10",
+   "fine": "2027-01-10",
    "sindacati": "OSP CUB TRASPORTI",
    "settore": "Trasporto pubblico locale",
    "categoria": "PERSONALE SOC. AMAT DI PALERMO",
@@ -310,6 +342,20 @@
    "rilevanza": "Locale",
    "regione": "Puglia",
    "provincia": "Bari",
+   "note": "",
+   "viaggio": "",
+   "giorni": []
+  },
+  {
+   "inizio": "2027-01-11",
+   "fine": "2027-01-12",
+   "sindacati": "OSP SGB",
+   "settore": "Circolazione e sicurezza stradale",
+   "categoria": "PERSONALE SOC. GSA ADDETTO ALLA SORVEGLIANZA ANTINCENDIO AUTOSTRADA A1 TRATTA INCISA-SASSO MARCONI",
+   "modalita": "24 ORE: PRIMO TURNO DALLE 8.00 ALLE 20.00 - SECONDO TURNO DALLE 20.00 ALLE 8.00 DEL 2/1",
+   "rilevanza": "Interregionale",
+   "regione": "Italia",
+   "provincia": "Tutte",
    "note": "",
    "viaggio": "",
    "giorni": []
