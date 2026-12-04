@@ -28,7 +28,7 @@
 <script type="text/javascript" src="/mit2/public/js/dataTables.tableTools.min.js"></script>    </head>
     <body>
         <script type="text/javascript">
-    dataOdierna="03/12/2026";
+    dataOdierna="04/12/2026";
         jQuery.extend(jQuery.fn.dataTableExt.oSort, {
         "date-euro-pre": function (a) {
             var x;
@@ -278,7 +278,7 @@
     <div class="titleScioperi">
         Prospetto degli scioperi dei trasporti aggiornato alla data: 
         <span class="dataAggiornamentoSciopero">
-            03/12/2026        </span>
+            04/12/2026        </span>
     </div>
 </div>
 <div class="emailTestoScioperi">
@@ -627,34 +627,6 @@
                         <td>
                             15/12/2026                        </td>
                         <td>
-                            RSA UILT-UIL                        </td>
-                        <td> 
-                            Aereo                        </td>                        
-                        <td> 
-                            PERSONALE SOC. ENAV APT BOLOGNA                        </td>                        
-                        <td>
-                            24 ORE: DALLE 00.00 ALLE 24.00                        </td>
-                        <td>
-                            Interregionale                        </td>
-                        <td>
-                                                    </td>
-                        <td>
-                            16/10/2026                        </td>
-                        <td>
-                            Emilia-Romagna                        </td>
-                        <td>
-                             Tutte                        </td>
-                        <td>
-16/10/2026 14:17
-                        </td>
-                    </tr>
-                    <tr>
-                        <td class="details-control"></td>
-                        <td>
-                            15/12/2026                        </td>
-                        <td>
-                            15/12/2026                        </td>
-                        <td>
                             CLAAI/URITAXI/UTI/UNIMPRESA/ORSA TAXI/UGL TAXI/FEDERTAXI CISAL/SITAN/FAST CONFSAL TAXI/SATAM/TAM/USB TAXI/FILT CGIL TAXI/UILTRASPORTI/ATLT/CONSULTAXI/SUL TAXI/ATITAXI                        </td>
                         <td> 
                             Taxi                        </td>                        
@@ -674,6 +646,62 @@
                             Tutte                        </td>
                         <td>
 02/11/2026 18:37
+                        </td>
+                    </tr>
+                    <tr>
+                        <td class="details-control"></td>
+                        <td>
+                            15/12/2026                        </td>
+                        <td>
+                            15/12/2026                        </td>
+                        <td>
+                            OSR USB LAVORO PRIVATO                        </td>
+                        <td> 
+                            Trasporto pubblico locale                        </td>                        
+                        <td> 
+                            PERSONALE SOC. CSP DI CIVITAVECCHIA (RM)                        </td>                        
+                        <td>
+                            4 ORE: DALLE 08.30 ALLE 12.30                        </td>
+                        <td>
+                            Territoriale                        </td>
+                        <td>
+                                                    </td>
+                        <td>
+                            03/12/2026                        </td>
+                        <td>
+                            Lazio                        </td>
+                        <td>
+                            Roma                        </td>
+                        <td>
+03/12/2026 10:02
+                        </td>
+                    </tr>
+                    <tr>
+                        <td class="details-control"></td>
+                        <td>
+                            15/12/2026                        </td>
+                        <td>
+                            15/12/2026                        </td>
+                        <td>
+                            OST FILT-CGIL/FIT-CISL/UILT-UIL                        </td>
+                        <td> 
+                            Trasporto pubblico locale                        </td>                        
+                        <td> 
+                            PERSONALE SOC. CSP DI CIVITAVECCHIA (RM)                        </td>                        
+                        <td>
+                            4 ORE: DALLE 08.30 ALLE 12.30                        </td>
+                        <td>
+                            Territoriale                        </td>
+                        <td>
+                                                    </td>
+                        <td>
+                            03/12/2026                        </td>
+                        <td>
+                            Lazio                        </td>
+                        <td>
+                            Roma                        </td>
+                        <td>
+03/12/2026 10:59
                         </td>
                     </tr>
                     <tr>
@@ -2469,144 +2497,6 @@
                                     </td>
                                     <td>
                                         <span class="eleDatoTd">
-                                            RSA UILT-UIL                                        </span>                            
-                                    </td>
-                                </tr>
-                                <tr>
-                                    <td>
-                                        <span class="eleLblTd">
-                                            Settore dello sciopero:
-                                        </span>
-                                    </td>
-                                    <td>
-                                        <span class="eleDatoTd">
-                                            Aereo                                        </span>
-                                    </td>
-                                </tr>
-                                <tr>
-                                    <td>
-                                        <span class="eleLblTd">
-                                            Categoria dello sciopero:
-                                        </span>
-                                    </td>
-                                    <td>
-                                        <span class="eleDatoTd">
-                                            PERSONALE SOC. ENAV APT BOLOGNA                                        </span>
-                                    </td>
-                                </tr>
-                                <tr>
-                                    <td>
-                                        <span class="eleLblTd">
-                                            Modalità dello sciopero:
-                                        </span>
-                                    </td>
-                                    <td>
-                                        <span class="eleDatoTd">
-                                            24 ORE: DALLE 00.00 ALLE 24.00                                        </span>
-                                    </td>
-                                </tr>
-                                <tr>
-                                    <td>
-                                        <span class="eleLblTd">
-                                            Rilevanza dello sciopero:
-                                        </span>
-                                    </td>
-                                    <td>
-                                        <span class="eleDatoTd">
-                                            Interregionale                                        </span>
-                                    </td>
-                                </tr>
-                                <tr>
-                                    <td>
-                                        <span class="eleLblTd">
-                                            Note:
-                                        </span>
-                                    </td>
-                                    <td>
-                                        <span class="eleDatoTd">
-                                                                                    </span>
-                                    </td>
-                                </tr>
-                                <tr>
-                                    <td>
-                                        <span class="eleLblTd">
-                                            Data proclamazione
-                                        </span>
-                                    </td>
-                                    <td>
-                                        <span class="eleDatoTd">
-                                            16/10/2026                                        </span>                            
-                                    </td>
-                                </tr>
-                                <tr>
-                                    <td>
-                                        <span class="eleLblTd">
-                                            Regione:
-                                        </span>
-                                    </td>
-                                    <td>
-                                        <span class="eleDatoTd">
-                                            Emilia-Romagna                                        </span>
-                                    </td>
-                                </tr>
-                                <tr>
-                                    <td>
-                                        <span class="eleLblTd">
-                                            Provincia:
-                                        </span>
-                                    </td>
-                                    <td>
-                                        <span class="eleDatoTd">
-                                             Tutte                                        </span>
-                                    </td>
-                                </tr>
-                                <tr>
-                                    <td>
-                                        <span class="eleLblTd">
-                                            Data ricezione:
-                                        </span>
-                                    </td>
-                                    <td>
-                                                            
-                                            <span class="eleDatoTd">                                                                          
-                                                16/10/2026 14:00                                            </span>
-                                        
-                                    </td>
-                                </tr>
-                            </table>
-                        </li>                                            
-                        <li>
-                            <table class="table-responsive table-bordered table-striped">
-                                <tr>
-                                    <td>
-                                        <span class="eleLblTd">
-                                            Data inizio
-                                        </span>
-                                    </td>
-                                    <td>
-                                        <span class="eleDatoTd">
-                                            15/12/2026                                        </span>                            
-                                    </td>
-                                </tr>
-                                <tr>
-                                    <td>
-                                        <span class="eleLblTd">
-                                            Data fine
-                                        </span>
-                                    </td>
-                                    <td>
-                                        <span class="eleDatoTd">
-                                            15/12/2026                                        </span>                            
-                                    </td>
-                                </tr>
-                                <tr>
-                                    <td>
-                                        <span class="eleLblTd">
-                                            Sindacati
-                                        </span>
-                                    </td>
-                                    <td>
-                                        <span class="eleDatoTd">
                                             CLAAI/URITAXI/UTI/UNIMPRESA/ORSA TAXI/UGL TAXI/FEDERTAXI CISAL/SITAN/FAST CONFSAL TAXI/SATAM/TAM/USB TAXI/FILT CGIL TAXI/UILTRASPORTI/ATLT/CONSULTAXI/SUL TAXI/ATITAXI                                        </span>                            
                                     </td>
                                 </tr>
@@ -2708,6 +2598,282 @@
                                                             
                                             <span class="eleDatoTd">                                                                          
                                                 02/11/2026 18:00                                            </span>
+                                        
+                                    </td>
+                                </tr>
+                            </table>
+                        </li>                                            
+                        <li>
+                            <table class="table-responsive table-bordered table-striped">
+                                <tr>
+                                    <td>
+                                        <span class="eleLblTd">
+                                            Data inizio
+                                        </span>
+                                    </td>
+                                    <td>
+                                        <span class="eleDatoTd">
+                                            15/12/2026                                        </span>                            
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <span class="eleLblTd">
+                                            Data fine
+                                        </span>
+                                    </td>
+                                    <td>
+                                        <span class="eleDatoTd">
+                                            15/12/2026                                        </span>                            
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <span class="eleLblTd">
+                                            Sindacati
+                                        </span>
+                                    </td>
+                                    <td>
+                                        <span class="eleDatoTd">
+                                            OSR USB LAVORO PRIVATO                                        </span>                            
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <span class="eleLblTd">
+                                            Settore dello sciopero:
+                                        </span>
+                                    </td>
+                                    <td>
+                                        <span class="eleDatoTd">
+                                            Trasporto pubblico locale                                        </span>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <span class="eleLblTd">
+                                            Categoria dello sciopero:
+                                        </span>
+                                    </td>
+                                    <td>
+                                        <span class="eleDatoTd">
+                                            PERSONALE SOC. CSP DI CIVITAVECCHIA (RM)                                        </span>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <span class="eleLblTd">
+                                            Modalità dello sciopero:
+                                        </span>
+                                    </td>
+                                    <td>
+                                        <span class="eleDatoTd">
+                                            4 ORE: DALLE 08.30 ALLE 12.30                                        </span>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <span class="eleLblTd">
+                                            Rilevanza dello sciopero:
+                                        </span>
+                                    </td>
+                                    <td>
+                                        <span class="eleDatoTd">
+                                            Territoriale                                        </span>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <span class="eleLblTd">
+                                            Note:
+                                        </span>
+                                    </td>
+                                    <td>
+                                        <span class="eleDatoTd">
+                                                                                    </span>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <span class="eleLblTd">
+                                            Data proclamazione
+                                        </span>
+                                    </td>
+                                    <td>
+                                        <span class="eleDatoTd">
+                                            03/12/2026                                        </span>                            
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <span class="eleLblTd">
+                                            Regione:
+                                        </span>
+                                    </td>
+                                    <td>
+                                        <span class="eleDatoTd">
+                                            Lazio                                        </span>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <span class="eleLblTd">
+                                            Provincia:
+                                        </span>
+                                    </td>
+                                    <td>
+                                        <span class="eleDatoTd">
+                                            Roma                                        </span>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <span class="eleLblTd">
+                                            Data ricezione:
+                                        </span>
+                                    </td>
+                                    <td>
+                                                            
+                                            <span class="eleDatoTd">                                                                          
+                                                03/12/2026 10:00                                            </span>
+                                        
+                                    </td>
+                                </tr>
+                            </table>
+                        </li>                                            
+                        <li>
+                            <table class="table-responsive table-bordered table-striped">
+                                <tr>
+                                    <td>
+                                        <span class="eleLblTd">
+                                            Data inizio
+                                        </span>
+                                    </td>
+                                    <td>
+                                        <span class="eleDatoTd">
+                                            15/12/2026                                        </span>                            
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <span class="eleLblTd">
+                                            Data fine
+                                        </span>
+                                    </td>
+                                    <td>
+                                        <span class="eleDatoTd">
+                                            15/12/2026                                        </span>                            
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <span class="eleLblTd">
+                                            Sindacati
+                                        </span>
+                                    </td>
+                                    <td>
+                                        <span class="eleDatoTd">
+                                            OST FILT-CGIL/FIT-CISL/UILT-UIL                                        </span>                            
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <span class="eleLblTd">
+                                            Settore dello sciopero:
+                                        </span>
+                                    </td>
+                                    <td>
+                                        <span class="eleDatoTd">
+                                            Trasporto pubblico locale                                        </span>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <span class="eleLblTd">
+                                            Categoria dello sciopero:
+                                        </span>
+                                    </td>
+                                    <td>
+                                        <span class="eleDatoTd">
+                                            PERSONALE SOC. CSP DI CIVITAVECCHIA (RM)                                        </span>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <span class="eleLblTd">
+                                            Modalità dello sciopero:
+                                        </span>
+                                    </td>
+                                    <td>
+                                        <span class="eleDatoTd">
+                                            4 ORE: DALLE 08.30 ALLE 12.30                                        </span>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <span class="eleLblTd">
+                                            Rilevanza dello sciopero:
+                                        </span>
+                                    </td>
+                                    <td>
+                                        <span class="eleDatoTd">
+                                            Territoriale                                        </span>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <span class="eleLblTd">
+                                            Note:
+                                        </span>
+                                    </td>
+                                    <td>
+                                        <span class="eleDatoTd">
+                                                                                    </span>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <span class="eleLblTd">
+                                            Data proclamazione
+                                        </span>
+                                    </td>
+                                    <td>
+                                        <span class="eleDatoTd">
+                                            03/12/2026                                        </span>                            
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <span class="eleLblTd">
+                                            Regione:
+                                        </span>
+                                    </td>
+                                    <td>
+                                        <span class="eleDatoTd">
+                                            Lazio                                        </span>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <span class="eleLblTd">
+                                            Provincia:
+                                        </span>
+                                    </td>
+                                    <td>
+                                        <span class="eleDatoTd">
+                                            Roma                                        </span>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <span class="eleLblTd">
+                                            Data ricezione:
+                                        </span>
+                                    </td>
+                                    <td>
+                                                            
+                                            <span class="eleDatoTd">                                                                          
+                                                03/12/2026 10:00                                            </span>
                                         
                                     </td>
                                 </tr>
