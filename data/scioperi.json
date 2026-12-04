@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-03",
+ "aggiornato": "2026-12-04",
  "fonte": "Ministero delle Infrastrutture e dei Trasporti – Osservatorio sui conflitti sindacali",
  "url": "https://scioperi.mit.gov.it/mit2/public/scioperi",
  "scioperi": [
@@ -112,22 +112,6 @@
   {
    "inizio": "2026-12-15",
    "fine": "2026-12-15",
-   "sindacati": "RSA UILT-UIL",
-   "settore": "Aereo",
-   "categoria": "PERSONALE SOC. ENAV APT BOLOGNA",
-   "modalita": "24 ORE: DALLE 00.00 ALLE 24.00",
-   "rilevanza": "Interregionale",
-   "regione": "Emilia-Romagna",
-   "provincia": "Tutte",
-   "note": "",
-   "viaggio": "aerei",
-   "giorni": [
-    "2026-12-15"
-   ]
-  },
-  {
-   "inizio": "2026-12-15",
-   "fine": "2026-12-15",
    "sindacati": "CLAAI/URITAXI/UTI/UNIMPRESA/ORSA TAXI/UGL TAXI/FEDERTAXI CISAL/SITAN/FAST CONFSAL TAXI/SATAM/TAM/USB TAXI/FILT CGIL TAXI/UILTRASPORTI/ATLT/CONSULTAXI/SUL TAXI/ATITAXI",
    "settore": "Taxi",
    "categoria": "ADDETTI AL SERVIZIO TAXI",
@@ -135,6 +119,34 @@
    "rilevanza": "Nazionale",
    "regione": "Italia",
    "provincia": "Tutte",
+   "note": "",
+   "viaggio": "",
+   "giorni": []
+  },
+  {
+   "inizio": "2026-12-15",
+   "fine": "2026-12-15",
+   "sindacati": "OSR USB LAVORO PRIVATO",
+   "settore": "Trasporto pubblico locale",
+   "categoria": "PERSONALE SOC. CSP DI CIVITAVECCHIA (RM)",
+   "modalita": "4 ORE: DALLE 08.30 ALLE 12.30",
+   "rilevanza": "Territoriale",
+   "regione": "Lazio",
+   "provincia": "Roma",
+   "note": "",
+   "viaggio": "",
+   "giorni": []
+  },
+  {
+   "inizio": "2026-12-15",
+   "fine": "2026-12-15",
+   "sindacati": "OST FILT-CGIL/FIT-CISL/UILT-UIL",
+   "settore": "Trasporto pubblico locale",
+   "categoria": "PERSONALE SOC. CSP DI CIVITAVECCHIA (RM)",
+   "modalita": "4 ORE: DALLE 08.30 ALLE 12.30",
+   "rilevanza": "Territoriale",
+   "regione": "Lazio",
+   "provincia": "Roma",
    "note": "",
    "viaggio": "",
    "giorni": []
