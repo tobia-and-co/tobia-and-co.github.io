@@ -1,40 +1,8 @@
 {
- "aggiornato": "2026-12-04",
+ "aggiornato": "2026-12-05",
  "fonte": "Ministero delle Infrastrutture e dei Trasporti – Osservatorio sui conflitti sindacali",
  "url": "https://scioperi.mit.gov.it/mit2/public/scioperi",
  "scioperi": [
-  {
-   "inizio": "2026-12-04",
-   "fine": "2026-12-04",
-   "sindacati": "CUB/ADL VARESE/SGB/SBM/SGC/SI-COBAS",
-   "settore": "Generale",
-   "categoria": "SCIOPERO GENERALE CATEGORIE PUBBLICHE E PRIVATE",
-   "modalita": "INTERA GIORNATA - AEREO: DALLE 00.00 ALLE 23.59; FERROVIARIO DALLE 21.00 DEL 3/12 ALLE 21.00 DEL 4/12; AUTOSTRADE: DALLE 22.00 DEL 3/12 ALLE 22.00 DEL 4/12, TPL: MODALITA' TERRITORIALI; MARITTIMO (ADESIONE ORSA CON MODALITA' NON COMUNICATE)",
-   "rilevanza": "Nazionale",
-   "regione": "Italia",
-   "provincia": "Tutte",
-   "note": "ADESIONE OO.SS. AL-COBAS, LMO, ORSA E USB LAVORO PRIVATO",
-   "viaggio": "treni",
-   "giorni": [
-    "2026-12-04"
-   ]
-  },
-  {
-   "inizio": "2026-12-04",
-   "fine": "2026-12-04",
-   "sindacati": "UNIONE SINDACALE ITALIANA USI 1912",
-   "settore": "Generale",
-   "categoria": "SCIOPERO GENERALE PERS. A TEMPO DETERMINATO E INDETERMINATO CON CONTRATTI PRECARI E ATIPICI DI TUTTI I COMPARTI CON ESCLUSIONE DEL SETTORE TRASPORTI",
-   "modalita": "INTERA GIORNATA",
-   "rilevanza": "Nazionale",
-   "regione": "Italia",
-   "provincia": "Tutte",
-   "note": "",
-   "viaggio": "treni",
-   "giorni": [
-    "2026-12-04"
-   ]
-  },
   {
    "inizio": "2026-12-14",
    "fine": "2026-12-14",
@@ -104,20 +72,6 @@
    "modalita": "NON COMUNICATE",
    "rilevanza": "Regionale",
    "regione": "Sardegna",
-   "provincia": "Tutte",
-   "note": "",
-   "viaggio": "",
-   "giorni": []
-  },
-  {
-   "inizio": "2026-12-15",
-   "fine": "2026-12-15",
-   "sindacati": "CLAAI/URITAXI/UTI/UNIMPRESA/ORSA TAXI/UGL TAXI/FEDERTAXI CISAL/SITAN/FAST CONFSAL TAXI/SATAM/TAM/USB TAXI/FILT CGIL TAXI/UILTRASPORTI/ATLT/CONSULTAXI/SUL TAXI/ATITAXI",
-   "settore": "Taxi",
-   "categoria": "ADDETTI AL SERVIZIO TAXI",
-   "modalita": "14 ORE: DALLE 08.00 ALLE 22.00",
-   "rilevanza": "Nazionale",
-   "regione": "Italia",
    "provincia": "Tutte",
    "note": "",
    "viaggio": "",
