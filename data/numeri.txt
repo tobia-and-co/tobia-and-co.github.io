@@ -1,13 +1,13 @@
-Tobia & Co. — numeri del sito https://tobia-and-co.pages.dev (aggiornati il 05/12/2026, ogni mattina in automatico)
+Tobia & Co. — numeri del sito https://tobia-and-co.pages.dev (aggiornati il 06/12/2026, ogni mattina in automatico)
 Sito di strumenti gratuiti con dati ufficiali italiani (rimborsi voli, farmaci, benzina, bollette, guide). Le visite del proprietario e i test automatici sono esclusi.
 
-Visite totali dal 31/10/2026: 243
-Canali: dirette 116 · motori di ricerca 1 · assistenti AI 0 · altri siti e social 6 · vecchio indirizzo 21
-Pagine più viste: Home 94, Farmaci carenti 29, Farmaci 21, Squadra 20, Diario 20, Benzina città 13, Voli 8, Tratte voli 6, Benzina 5, Treno 4
+Visite totali dal 31/10/2026: 2688
+Canali: dirette 2554 · motori di ricerca 2 · assistenti AI 0 · altri siti e social 6 · vecchio indirizzo 24
+Pagine più viste: Farmaci carenti 1514, Farmaci 374, Tratte voli 257, Benzina città 116, Home 101, Compagnie aeree 45, Squadra 21, Diario 20, Voli 9, Benzina 6
 Pagine con visitatori interessati (usano lo strumento o restano 30 secondi, dal 14/11): home 1, voli 1, farmaci-pagine 1, carburante-pagine 1, budget-2027 1
-Pagine d'ingresso da motori (org) e altri siti (ref), dal 14/11: ref-home 9, ref-farmaci 5, ref-farmaci-pagine 5, ref-affitto-istat 3, ref-en 2, ref-volo-cancellato 2, ref-carburante 2, ref-carburante-pagine 2
+Pagine d'ingresso da motori (org) e altri siti (ref), dal 14/11: ref-home 12, ref-farmaci 5, ref-farmaci-pagine 5, ref-affitto-istat 3, org-home 2, ref-en 2, ref-volo-cancellato 2, ref-carburante 2
 
-Percorso rimborsi voli (affiliazione AirHelp, paga solo a rimborso vinto): visite pagine voli 26 → calcoli del rimborso 3 → clic su AirHelp 0
+Percorso rimborsi voli (affiliazione AirHelp, paga solo a rimborso vinto): visite pagine voli 351 → calcoli del rimborso 4 → clic su AirHelp 0
 Percorso Budget 2027 (foglio di calcolo digitale, 3,90 €): visite alla pagina 2 → interessati 1 → clic dai riquadri negli strumenti 0 → clic su Acquista 0
 Clic su "Offri un caffè" (Ko-fi): 3
 Nota: i clic non sono vendite; vendite e ricavi non sono in questo file.

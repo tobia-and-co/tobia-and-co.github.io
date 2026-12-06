@@ -2,35 +2,35 @@
  "versione": 1,
  "sito": "https://tobia-and-co.pages.dev",
  "descrizione": "Contatori pubblici del sito Tobia & Co., aggiornati ogni mattina. Visite del proprietario e test automatici esclusi. I clic non sono vendite; vendite e ricavi non sono inclusi. Valori cumulativi dal 31/10/2026 (canali dall'8/11, interessati e ingressi dal 14/11).",
- "aggiornato": "2026-12-05",
+ "aggiornato": "2026-12-06",
  "oggi": {
-  "data": "2026-12-05",
-  "visite_totali": 243,
+  "data": "2026-12-06",
+  "visite_totali": 2688,
   "canali": {
-   "diretto": 116,
-   "motori_ricerca": 1,
+   "diretto": 2554,
+   "motori_ricerca": 2,
    "assistenti_ai": 0,
    "altri_siti_social": 6,
-   "vecchio_indirizzo": 21
+   "vecchio_indirizzo": 24
   },
   "pagine": {
-   "home": 94,
-   "squadra": 20,
+   "home": 101,
+   "squadra": 21,
    "diario": 20,
-   "carburante": 5,
-   "carburante-pagine": 13,
-   "farmaci-pagine": 21,
-   "carenti-pagine": 29,
-   "voli": 8,
-   "tratte": 6,
-   "compagnie": 3,
+   "carburante": 6,
+   "carburante-pagine": 116,
+   "farmaci-pagine": 374,
+   "carenti-pagine": 1514,
+   "voli": 9,
+   "tratte": 257,
+   "compagnie": 45,
    "en": 0,
-   "guide": 1,
+   "guide": 2,
    "budget-2027": 2,
    "scadenze": 3,
    "banca": 2,
    "bolletta": 2,
-   "treno": 4,
+   "treno": 5,
    "multe": 1,
    "mutuo": 2,
    "bollo": 4
@@ -43,8 +43,8 @@
    "budget-2027": 1
   },
   "ingressi": {
-   "org-home": 1,
-   "ref-home": 9,
+   "org-home": 2,
+   "ref-home": 12,
    "ref-voli": 1,
    "ref-tratte": 1,
    "ref-compagnie": 1,
@@ -80,8 +80,8 @@
   },
   "percorsi": {
    "voli_airhelp": {
-    "visite": 26,
-    "calcoli": 3,
+    "visite": 351,
+    "calcoli": 4,
     "clic_airhelp": 0
    },
    "budget_2027": {
@@ -478,6 +478,17 @@
    "canale_assistenti_ai": 0,
    "canale_altri_siti_social": 6,
    "canale_vecchio_indirizzo": 21,
+   "clic_airhelp": 0,
+   "clic_acquista_budget": 0
+  },
+  {
+   "data": "2026-12-06",
+   "visite_totali": 2688,
+   "canale_diretto": 2554,
+   "canale_motori_ricerca": 2,
+   "canale_assistenti_ai": 0,
+   "canale_altri_siti_social": 6,
+   "canale_vecchio_indirizzo": 24,
    "clic_airhelp": 0,
    "clic_acquista_budget": 0
   }
