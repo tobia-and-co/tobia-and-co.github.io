@@ -14,6 +14,10 @@
   // visite fatte da programmi di prova (browser automatici): contate a parte come 'da-test', mai nei totali
   var prova = false;
   try { prova = navigator.webdriver === true || /HeadlessChrome|Playwright|Lighthouse/i.test(navigator.userAgent); } catch (e) {}
+  // robot dei motori di ricerca e altri lettori automatici: contati a parte come 'da-robot', mai nei totali
+  var robot = false;
+  try { robot = !prova && /bot\b|bot\/|crawl|spider|slurp|Google-InspectionTool|Mediapartners|facebookexternalhit|preview|Google-Read-Aloud|AdsBot/i.test(navigator.userAgent); } catch (e) {}
+  if (robot && !locale) { try { fetch('https://abacus.jasoncameron.dev/hit/tobiaandco/da-robot', { mode: 'cors', keepalive: true }).catch(function () {}); } catch (e) {} locale = true; }
   if (prova && !locale) { try { fetch('https://abacus.jasoncameron.dev/hit/tobiaandco/da-test', { mode: 'cors', keepalive: true }).catch(function () {}); } catch (e) {} locale = true; }
   var giaContati = {};
   // tobiaConta('nome'): conta un'azione al massimo una volta per pagina aperta
