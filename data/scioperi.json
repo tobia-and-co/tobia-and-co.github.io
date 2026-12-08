@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-07",
+ "aggiornato": "2026-12-08",
  "fonte": "Ministero delle Infrastrutture e dei Trasporti – Osservatorio sui conflitti sindacali",
  "url": "https://scioperi.mit.gov.it/mit2/public/scioperi",
  "scioperi": [
@@ -219,6 +219,20 @@
    "rilevanza": "Locale",
    "regione": "Toscana",
    "provincia": "Firenze",
+   "note": "",
+   "viaggio": "",
+   "giorni": []
+  },
+  {
+   "inizio": "2026-12-16",
+   "fine": "2026-12-16",
+   "sindacati": "OSR ORSA AUTOFERRO TPL",
+   "settore": "Trasporto pubblico locale",
+   "categoria": "PERSONALE DI MACCHINA DELLE LINEE VESUVIANE SOC. EAV DI NAPOLI",
+   "modalita": "4 ORE: DELLE 19.45 ALLE 23.45",
+   "rilevanza": "Locale",
+   "regione": "Campania",
+   "provincia": "Napoli",
    "note": "",
    "viaggio": "",
    "giorni": []
@@ -520,6 +534,20 @@
    "rilevanza": "Locale",
    "regione": "Campania",
    "provincia": "Napoli",
+   "note": "",
+   "viaggio": "",
+   "giorni": []
+  },
+  {
+   "inizio": "2027-01-29",
+   "fine": "2027-01-29",
+   "sindacati": "OSR FILT-CGIL/FIT-CISL/UILT-UIL/UGL FERROVIERI/FAST-CONFSAL/ORSA FERROVIE",
+   "settore": "Ferroviario",
+   "categoria": "PERSONALE EQUIPAGGI DELLA SOC. TRENITALIA DIREZIONE REGIONALE SICILIA",
+   "modalita": "8 ORE: DALLE 9.01 ALLE 17.00",
+   "rilevanza": "Regionale",
+   "regione": "Sicilia",
+   "provincia": "Tutte",
    "note": "",
    "viaggio": "",
    "giorni": []
