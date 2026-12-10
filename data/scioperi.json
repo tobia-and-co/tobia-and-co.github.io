@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-09",
+ "aggiornato": "2026-12-10",
  "fonte": "Ministero delle Infrastrutture e dei Trasporti – Osservatorio sui conflitti sindacali",
  "url": "https://scioperi.mit.gov.it/mit2/public/scioperi",
  "scioperi": [
@@ -255,20 +255,6 @@
    ]
   },
   {
-   "inizio": "2026-12-17",
-   "fine": "2026-12-17",
-   "sindacati": "FILT-CGIL/FIT-CISL/UILT-UIL/UGL/ORSA FERROVIE",
-   "settore": "Appalti ferroviari",
-   "categoria": "PERSONALE AZIENDE GAM E PS SERVIZI ( CONSORZIO STABILE IMPERO )",
-   "modalita": "MEZZO TURNO PER OGNI TURNO DI LAVORO",
-   "rilevanza": "Nazionale",
-   "regione": "Italia",
-   "provincia": "Tutte",
-   "note": "",
-   "viaggio": "",
-   "giorni": []
-  },
-  {
    "inizio": "2026-12-18",
    "fine": "2026-12-18",
    "sindacati": "USB LAVORO PRIVATO",
@@ -292,6 +278,20 @@
    "rilevanza": "Locale",
    "regione": "Campania",
    "provincia": "Napoli",
+   "note": "",
+   "viaggio": "",
+   "giorni": []
+  },
+  {
+   "inizio": "2027-01-08",
+   "fine": "2027-01-08",
+   "sindacati": "OSP COBAS LAVORO PRIVATO",
+   "settore": "Trasporto pubblico locale",
+   "categoria": "PERSONALE SOC. GEST SERVIZIO TRANVIA DI FIRENZE",
+   "modalita": "24 ORE",
+   "rilevanza": "Locale",
+   "regione": "Toscana",
+   "provincia": "Firenze",
    "note": "",
    "viaggio": "",
    "giorni": []
