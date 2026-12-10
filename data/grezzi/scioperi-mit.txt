@@ -28,7 +28,7 @@
 <script type="text/javascript" src="/mit2/public/js/dataTables.tableTools.min.js"></script>    </head>
     <body>
         <script type="text/javascript">
-    dataOdierna="09/12/2026";
+    dataOdierna="10/12/2026";
         jQuery.extend(jQuery.fn.dataTableExt.oSort, {
         "date-euro-pre": function (a) {
             var x;
@@ -278,7 +278,7 @@
     <div class="titleScioperi">
         Prospetto degli scioperi dei trasporti aggiornato alla data: 
         <span class="dataAggiornamentoSciopero">
-            09/12/2026        </span>
+            10/12/2026        </span>
     </div>
 </div>
 <div class="emailTestoScioperi">
@@ -903,34 +903,6 @@
                     <tr>
                         <td class="details-control"></td>
                         <td>
-                            17/12/2026                        </td>
-                        <td>
-                            17/12/2026                        </td>
-                        <td>
-                            FILT-CGIL/FIT-CISL/UILT-UIL/UGL/ORSA FERROVIE                        </td>
-                        <td> 
-                            Appalti ferroviari                        </td>                        
-                        <td> 
-                            PERSONALE AZIENDE GAM E PS SERVIZI ( CONSORZIO STABILE IMPERO )                        </td>                        
-                        <td>
-                            MEZZO TURNO PER OGNI TURNO DI LAVORO                        </td>
-                        <td>
-                            Nazionale                        </td>
-                        <td>
-                                                    </td>
-                        <td>
-                            21/11/2026                        </td>
-                        <td>
-                             Italia                        </td>
-                        <td>
-                            Tutte                        </td>
-                        <td>
-21/11/2026 09:33
-                        </td>
-                    </tr>
-                    <tr>
-                        <td class="details-control"></td>
-                        <td>
                             18/12/2026                        </td>
                         <td>
                             18/12/2026                        </td>
@@ -982,6 +954,34 @@
                             Napoli                        </td>
                         <td>
 23/11/2026 11:27
+                        </td>
+                    </tr>
+                    <tr>
+                        <td class="details-control"></td>
+                        <td>
+                            08/01/2027                        </td>
+                        <td>
+                            08/01/2027                        </td>
+                        <td>
+                            OSP COBAS LAVORO PRIVATO                        </td>
+                        <td> 
+                            Trasporto pubblico locale                        </td>                        
+                        <td> 
+                            PERSONALE SOC. GEST SERVIZIO TRANVIA DI FIRENZE                        </td>                        
+                        <td>
+                            24 ORE                        </td>
+                        <td>
+                            Locale                        </td>
+                        <td>
+                                                    </td>
+                        <td>
+                            07/12/2026                        </td>
+                        <td>
+                            Toscana                        </td>
+                        <td>
+                            Firenze                        </td>
+                        <td>
+08/12/2026 13:47
                         </td>
                     </tr>
                     <tr>
@@ -3883,144 +3883,6 @@
                                     </td>
                                     <td>
                                         <span class="eleDatoTd">
-                                            17/12/2026                                        </span>                            
-                                    </td>
-                                </tr>
-                                <tr>
-                                    <td>
-                                        <span class="eleLblTd">
-                                            Data fine
-                                        </span>
-                                    </td>
-                                    <td>
-                                        <span class="eleDatoTd">
-                                            17/12/2026                                        </span>                            
-                                    </td>
-                                </tr>
-                                <tr>
-                                    <td>
-                                        <span class="eleLblTd">
-                                            Sindacati
-                                        </span>
-                                    </td>
-                                    <td>
-                                        <span class="eleDatoTd">
-                                            FILT-CGIL/FIT-CISL/UILT-UIL/UGL/ORSA FERROVIE                                        </span>                            
-                                    </td>
-                                </tr>
-                                <tr>
-                                    <td>
-                                        <span class="eleLblTd">
-                                            Settore dello sciopero:
-                                        </span>
-                                    </td>
-                                    <td>
-                                        <span class="eleDatoTd">
-                                            Appalti ferroviari                                        </span>
-                                    </td>
-                                </tr>
-                                <tr>
-                                    <td>
-                                        <span class="eleLblTd">
-                                            Categoria dello sciopero:
-                                        </span>
-                                    </td>
-                                    <td>
-                                        <span class="eleDatoTd">
-                                            PERSONALE AZIENDE GAM E PS SERVIZI ( CONSORZIO STABILE IMPERO )                                        </span>
-                                    </td>
-                                </tr>
-                                <tr>
-                                    <td>
-                                        <span class="eleLblTd">
-                                            Modalità dello sciopero:
-                                        </span>
-                                    </td>
-                                    <td>
-                                        <span class="eleDatoTd">
-                                            MEZZO TURNO PER OGNI TURNO DI LAVORO                                        </span>
-                                    </td>
-                                </tr>
-                                <tr>
-                                    <td>
-                                        <span class="eleLblTd">
-                                            Rilevanza dello sciopero:
-                                        </span>
-                                    </td>
-                                    <td>
-                                        <span class="eleDatoTd">
-                                            Nazionale                                        </span>
-                                    </td>
-                                </tr>
-                                <tr>
-                                    <td>
-                                        <span class="eleLblTd">
-                                            Note:
-                                        </span>
-                                    </td>
-                                    <td>
-                                        <span class="eleDatoTd">
-                                                                                    </span>
-                                    </td>
-                                </tr>
-                                <tr>
-                                    <td>
-                                        <span class="eleLblTd">
-                                            Data proclamazione
-                                        </span>
-                                    </td>
-                                    <td>
-                                        <span class="eleDatoTd">
-                                            21/11/2026                                        </span>                            
-                                    </td>
-                                </tr>
-                                <tr>
-                                    <td>
-                                        <span class="eleLblTd">
-                                            Regione:
-                                        </span>
-                                    </td>
-                                    <td>
-                                        <span class="eleDatoTd">
-                                             Italia                                        </span>
-                                    </td>
-                                </tr>
-                                <tr>
-                                    <td>
-                                        <span class="eleLblTd">
-                                            Provincia:
-                                        </span>
-                                    </td>
-                                    <td>
-                                        <span class="eleDatoTd">
-                                            Tutte                                        </span>
-                                    </td>
-                                </tr>
-                                <tr>
-                                    <td>
-                                        <span class="eleLblTd">
-                                            Data ricezione:
-                                        </span>
-                                    </td>
-                                    <td>
-                                                            
-                                            <span class="eleDatoTd">                                                                          
-                                                21/11/2026 09:00                                            </span>
-                                        
-                                    </td>
-                                </tr>
-                            </table>
-                        </li>                                            
-                        <li>
-                            <table class="table-responsive table-bordered table-striped">
-                                <tr>
-                                    <td>
-                                        <span class="eleLblTd">
-                                            Data inizio
-                                        </span>
-                                    </td>
-                                    <td>
-                                        <span class="eleDatoTd">
                                             18/12/2026                                        </span>                            
                                     </td>
                                 </tr>
@@ -4282,6 +4144,144 @@
                                                             
                                             <span class="eleDatoTd">                                                                          
                                                 23/11/2026 11:00                                            </span>
+                                        
+                                    </td>
+                                </tr>
+                            </table>
+                        </li>                                            
+                        <li>
+                            <table class="table-responsive table-bordered table-striped">
+                                <tr>
+                                    <td>
+                                        <span class="eleLblTd">
+                                            Data inizio
+                                        </span>
+                                    </td>
+                                    <td>
+                                        <span class="eleDatoTd">
+                                            08/01/2027                                        </span>                            
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <span class="eleLblTd">
+                                            Data fine
+                                        </span>
+                                    </td>
+                                    <td>
+                                        <span class="eleDatoTd">
+                                            08/01/2027                                        </span>                            
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <span class="eleLblTd">
+                                            Sindacati
+                                        </span>
+                                    </td>
+                                    <td>
+                                        <span class="eleDatoTd">
+                                            OSP COBAS LAVORO PRIVATO                                        </span>                            
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <span class="eleLblTd">
+                                            Settore dello sciopero:
+                                        </span>
+                                    </td>
+                                    <td>
+                                        <span class="eleDatoTd">
+                                            Trasporto pubblico locale                                        </span>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <span class="eleLblTd">
+                                            Categoria dello sciopero:
+                                        </span>
+                                    </td>
+                                    <td>
+                                        <span class="eleDatoTd">
+                                            PERSONALE SOC. GEST SERVIZIO TRANVIA DI FIRENZE                                        </span>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <span class="eleLblTd">
+                                            Modalità dello sciopero:
+                                        </span>
+                                    </td>
+                                    <td>
+                                        <span class="eleDatoTd">
+                                            24 ORE                                        </span>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <span class="eleLblTd">
+                                            Rilevanza dello sciopero:
+                                        </span>
+                                    </td>
+                                    <td>
+                                        <span class="eleDatoTd">
+                                            Locale                                        </span>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <span class="eleLblTd">
+                                            Note:
+                                        </span>
+                                    </td>
+                                    <td>
+                                        <span class="eleDatoTd">
+                                                                                    </span>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <span class="eleLblTd">
+                                            Data proclamazione
+                                        </span>
+                                    </td>
+                                    <td>
+                                        <span class="eleDatoTd">
+                                            07/12/2026                                        </span>                            
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <span class="eleLblTd">
+                                            Regione:
+                                        </span>
+                                    </td>
+                                    <td>
+                                        <span class="eleDatoTd">
+                                            Toscana                                        </span>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <span class="eleLblTd">
+                                            Provincia:
+                                        </span>
+                                    </td>
+                                    <td>
+                                        <span class="eleDatoTd">
+                                            Firenze                                        </span>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <span class="eleLblTd">
+                                            Data ricezione:
+                                        </span>
+                                    </td>
+                                    <td>
+                                                            
+                                            <span class="eleDatoTd">                                                                          
+                                                08/12/2026 13:00                                            </span>
                                         
                                     </td>
                                 </tr>
