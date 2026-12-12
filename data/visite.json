@@ -1,5 +1,5 @@
 {
-  "controllato": "2026-12-11",
+  "controllato": "2026-12-12",
   "visite": {
     "totale": 2692,
     "home": 101,
@@ -80,9 +80,9 @@
     "link-agenti": 6,
     "bonus-sociale": 2,
     "calcoli-bonus-sociale": 0,
-    "riquadro-viste": 8,
+    "riquadro-viste": 9,
     "codici-riquadro": 0,
-    "riquadro-farmaci-viste": 7,
+    "riquadro-farmaci-viste": 8,
     "riquadro-farmaci-ricerche": 0,
     "codici-riquadro-farmaci": 0,
     "multe": 4,
@@ -113,7 +113,7 @@
     "clic-budget-acquisto": 0,
     "clic-budget-riquadro": 0,
     "clic-budget-home": 0,
-    "da-test": 267,
+    "da-test": 268,
     "da-robot": 5,
     "pagina-404": 2,
     "int-home": 1,
