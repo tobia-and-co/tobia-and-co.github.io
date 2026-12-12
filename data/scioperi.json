@@ -1,8 +1,22 @@
 {
- "aggiornato": "2026-12-10",
+ "aggiornato": "2026-12-12",
  "fonte": "Ministero delle Infrastrutture e dei Trasporti – Osservatorio sui conflitti sindacali",
  "url": "https://scioperi.mit.gov.it/mit2/public/scioperi",
  "scioperi": [
+  {
+   "inizio": "2026-12-12",
+   "fine": "2026-12-12",
+   "sindacati": "RSA FILT-CGIL/FIT-CISL/UILT-UIL/FAISA-CISAL",
+   "settore": "Trasporto pubblico locale",
+   "categoria": "PERSONALE SOC. AMT DI GENOVA",
+   "modalita": "4 ORE: DALLE 11.00 ALLE 15.00",
+   "rilevanza": "Territoriale",
+   "regione": "Liguria",
+   "provincia": "Genova",
+   "note": "ART. 2, CO. 7 L. 146/90 E S.M.I.",
+   "viaggio": "",
+   "giorni": []
+  },
   {
    "inizio": "2026-12-14",
    "fine": "2026-12-14",
@@ -66,7 +80,7 @@
   {
    "inizio": "2026-12-14",
    "fine": "2026-12-15",
-   "sindacati": "NON COMUNICATE",
+   "sindacati": "OSR FILT-CGIL",
    "settore": "Trasporto merci",
    "categoria": "PERSONALE SOC. MNS TRASPORTI OPERANTE PRESSO LA SEDE OPERATIVA GLS ITALY DI PRATOSARDO (NU)",
    "modalita": "NON COMUNICATE",
@@ -292,6 +306,20 @@
    "rilevanza": "Locale",
    "regione": "Toscana",
    "provincia": "Firenze",
+   "note": "",
+   "viaggio": "",
+   "giorni": []
+  },
+  {
+   "inizio": "2027-01-09",
+   "fine": "2027-01-09",
+   "sindacati": "FIT-CISL/ORSA FERROVIE",
+   "settore": "Trasporto merci",
+   "categoria": "PERSONALE SOC. ALTMANN RAIL TRACTION",
+   "modalita": "2 ORE: DALLE 02.01 ALLE 04.00",
+   "rilevanza": "Nazionale",
+   "regione": "Italia",
+   "provincia": "Tutte",
    "note": "",
    "viaggio": "",
    "giorni": []
@@ -539,6 +567,37 @@
    "giorni": []
   },
   {
+   "inizio": "2027-01-20",
+   "fine": "2027-01-20",
+   "sindacati": "OSR FILT-CGIL/FIT-CISL/UILT-UIL/UGL/FAST/ORSA FERROVIE",
+   "settore": "Ferroviario",
+   "categoria": "PERSONALE SOC. FS SECURITY LIGURIA",
+   "modalita": "8 ORE: DALLE 09.01 ALLE 17.00",
+   "rilevanza": "Regionale",
+   "regione": "Liguria",
+   "provincia": "Tutte",
+   "note": "",
+   "viaggio": "",
+   "giorni": []
+  },
+  {
+   "inizio": "2027-01-21",
+   "fine": "2027-01-22",
+   "sindacati": "CUB TRASPORTI/SGB FERROVIE",
+   "settore": "Plurisettoriale",
+   "categoria": "PERSONALE IMPRESE CHE SVOLGONO ATTIVITA' FERROVIARIA",
+   "modalita": "SETTORE FERROVIARIO, TRASPORTO MERCI SU ROTAIA 24 ORE: DALLE 21.00 DEL 21/1 ALLE 20.59 DEL 22/1; *TPL: INTERA PRESTAZIONE DEL 22/1",
+   "rilevanza": "Nazionale",
+   "regione": "Italia",
+   "provincia": "Tutte",
+   "note": "*PER TPL SOCC. FER. SUD EST, GTT, SAD, TRENTINO TRASP., FER. UDINE C., SIST. TERRITORIALI, TFT, FERROTRAMVIARIA, FER.ADR. SANGRITANA-TUA, EAV, FER. GARGANO, FER. CALABRIA",
+   "viaggio": "treni",
+   "giorni": [
+    "2027-01-21",
+    "2027-01-22"
+   ]
+  },
+  {
    "inizio": "2027-01-29",
    "fine": "2027-01-29",
    "sindacati": "OSR FILT-CGIL/FIT-CISL/UILT-UIL/UGL FERROVIERI/FAST-CONFSAL/ORSA FERROVIE",
@@ -567,6 +626,20 @@
    "giorni": [
     "2027-02-01"
    ]
+  },
+  {
+   "inizio": "2027-02-12",
+   "fine": "2027-02-12",
+   "sindacati": "OSR FILT-CGIL/UILT-UIL/UGL-FNA",
+   "settore": "Trasporto pubblico locale",
+   "categoria": "PERSONALE DIVISIONE TRASPORTO FERROVIARIO SOC. EAV DI NAPOLI",
+   "modalita": "4 ORE: DALLE 19.30 ALLE 23.30",
+   "rilevanza": "Locale",
+   "regione": "Campania",
+   "provincia": "Napoli",
+   "note": "",
+   "viaggio": "",
+   "giorni": []
   },
   {
    "inizio": "2027-02-12",
