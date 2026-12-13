@@ -28,7 +28,7 @@
 <script type="text/javascript" src="/mit2/public/js/dataTables.tableTools.min.js"></script>    </head>
     <body>
         <script type="text/javascript">
-    dataOdierna="12/12/2026";
+    dataOdierna="13/12/2026";
         jQuery.extend(jQuery.fn.dataTableExt.oSort, {
         "date-euro-pre": function (a) {
             var x;
@@ -278,7 +278,7 @@
     <div class="titleScioperi">
         Prospetto degli scioperi dei trasporti aggiornato alla data: 
         <span class="dataAggiornamentoSciopero">
-            12/12/2026        </span>
+            13/12/2026        </span>
     </div>
 </div>
 <div class="emailTestoScioperi">
@@ -424,34 +424,6 @@
                     </tr>
                 </thead>
                 <tbody>
-                    <tr>
-                        <td class="details-control"></td>
-                        <td>
-                            12/12/2026                        </td>
-                        <td>
-                            12/12/2026                        </td>
-                        <td>
-                            RSA FILT-CGIL/FIT-CISL/UILT-UIL/FAISA-CISAL                        </td>
-                        <td> 
-                            Trasporto pubblico locale                        </td>                        
-                        <td> 
-                            PERSONALE SOC. AMT DI GENOVA                        </td>                        
-                        <td>
-                            4 ORE: DALLE 11.00 ALLE 15.00                        </td>
-                        <td>
-                            Territoriale                        </td>
-                        <td>
-                            ART. 2, CO. 7 L. 146/90 E S.M.I.                        </td>
-                        <td>
-                            11/12/2026                        </td>
-                        <td>
-                            Liguria                        </td>
-                        <td>
-                            Genova                        </td>
-                        <td>
-11/12/2026 15:14
-                        </td>
-                    </tr>
                     <tr>
                         <td class="details-control"></td>
                         <td>
@@ -1667,144 +1639,6 @@
         <div class="col-sm-12 " >
             <div class="listaScioperi">
                 <ol>            
-                        <li>
-                            <table class="table-responsive table-bordered table-striped">
-                                <tr>
-                                    <td>
-                                        <span class="eleLblTd">
-                                            Data inizio
-                                        </span>
-                                    </td>
-                                    <td>
-                                        <span class="eleDatoTd">
-                                            12/12/2026                                        </span>                            
-                                    </td>
-                                </tr>
-                                <tr>
-                                    <td>
-                                        <span class="eleLblTd">
-                                            Data fine
-                                        </span>
-                                    </td>
-                                    <td>
-                                        <span class="eleDatoTd">
-                                            12/12/2026                                        </span>                            
-                                    </td>
-                                </tr>
-                                <tr>
-                                    <td>
-                                        <span class="eleLblTd">
-                                            Sindacati
-                                        </span>
-                                    </td>
-                                    <td>
-                                        <span class="eleDatoTd">
-                                            RSA FILT-CGIL/FIT-CISL/UILT-UIL/FAISA-CISAL                                        </span>                            
-                                    </td>
-                                </tr>
-                                <tr>
-                                    <td>
-                                        <span class="eleLblTd">
-                                            Settore dello sciopero:
-                                        </span>
-                                    </td>
-                                    <td>
-                                        <span class="eleDatoTd">
-                                            Trasporto pubblico locale                                        </span>
-                                    </td>
-                                </tr>
-                                <tr>
-                                    <td>
-                                        <span class="eleLblTd">
-                                            Categoria dello sciopero:
-                                        </span>
-                                    </td>
-                                    <td>
-                                        <span class="eleDatoTd">
-                                            PERSONALE SOC. AMT DI GENOVA                                        </span>
-                                    </td>
-                                </tr>
-                                <tr>
-                                    <td>
-                                        <span class="eleLblTd">
-                                            Modalità dello sciopero:
-                                        </span>
-                                    </td>
-                                    <td>
-                                        <span class="eleDatoTd">
-                                            4 ORE: DALLE 11.00 ALLE 15.00                                        </span>
-                                    </td>
-                                </tr>
-                                <tr>
-                                    <td>
-                                        <span class="eleLblTd">
-                                            Rilevanza dello sciopero:
-                                        </span>
-                                    </td>
-                                    <td>
-                                        <span class="eleDatoTd">
-                                            Territoriale                                        </span>
-                                    </td>
-                                </tr>
-                                <tr>
-                                    <td>
-                                        <span class="eleLblTd">
-                                            Note:
-                                        </span>
-                                    </td>
-                                    <td>
-                                        <span class="eleDatoTd">
-                                            ART. 2, CO. 7 L. 146/90 E S.M.I.                                        </span>
-                                    </td>
-                                </tr>
-                                <tr>
-                                    <td>
-                                        <span class="eleLblTd">
-                                            Data proclamazione
-                                        </span>
-                                    </td>
-                                    <td>
-                                        <span class="eleDatoTd">
-                                            11/12/2026                                        </span>                            
-                                    </td>
-                                </tr>
-                                <tr>
-                                    <td>
-                                        <span class="eleLblTd">
-                                            Regione:
-                                        </span>
-                                    </td>
-                                    <td>
-                                        <span class="eleDatoTd">
-                                            Liguria                                        </span>
-                                    </td>
-                                </tr>
-                                <tr>
-                                    <td>
-                                        <span class="eleLblTd">
-                                            Provincia:
-                                        </span>
-                                    </td>
-                                    <td>
-                                        <span class="eleDatoTd">
-                                            Genova                                        </span>
-                                    </td>
-                                </tr>
-                                <tr>
-                                    <td>
-                                        <span class="eleLblTd">
-                                            Data ricezione:
-                                        </span>
-                                    </td>
-                                    <td>
-                                                            
-                                            <span class="eleDatoTd">                                                                          
-                                                11/12/2026 15:00                                            </span>
-                                        
-                                    </td>
-                                </tr>
-                            </table>
-                        </li>                                            
                         <li>
                             <table class="table-responsive table-bordered table-striped">
                                 <tr>
