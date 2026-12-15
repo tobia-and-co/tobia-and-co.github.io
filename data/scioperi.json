@@ -1,64 +1,8 @@
 {
- "aggiornato": "2026-12-14",
+ "aggiornato": "2026-12-15",
  "fonte": "Ministero delle Infrastrutture e dei Trasporti – Osservatorio sui conflitti sindacali",
  "url": "https://scioperi.mit.gov.it/mit2/public/scioperi",
  "scioperi": [
-  {
-   "inizio": "2026-12-14",
-   "fine": "2026-12-14",
-   "sindacati": "OSR FAST-CONFSAL",
-   "settore": "Aereo",
-   "categoria": "PERSONALE SOC. AVIATION SERVICES AEROPORTI DI ROMA FIUMICINO E CIAMPINO",
-   "modalita": "24 ORE: DALLE 00.00 ALLE 24.00",
-   "rilevanza": "Nazionale",
-   "regione": "Italia",
-   "provincia": "Tutte",
-   "note": "",
-   "viaggio": "aerei",
-   "giorni": []
-  },
-  {
-   "inizio": "2026-12-14",
-   "fine": "2026-12-14",
-   "sindacati": "FAST-CONFSAL",
-   "settore": "Aereo",
-   "categoria": "PERSONALE SOC. ADR SECURITY AEROPORTI DI ROMA (FIUMICINO E CIAMPINO)",
-   "modalita": "8 ORE: DALLE 10.00 ALLE 18.00",
-   "rilevanza": "Nazionale",
-   "regione": "Italia",
-   "provincia": "Tutte",
-   "note": "",
-   "viaggio": "aerei",
-   "giorni": []
-  },
-  {
-   "inizio": "2026-12-14",
-   "fine": "2026-12-14",
-   "sindacati": "OST FILT-CGIL/UILT-UIL/FAISA-CISAL/UGL-FNA + RSA",
-   "settore": "Trasporto pubblico locale",
-   "categoria": "PERSONALE SOCC.AUTOLINEE ROMANO REGIONALI E FRATELLI ROMANO DI CROTONE",
-   "modalita": "4 ORE: DALLE 10.59 ALLE 14.59",
-   "rilevanza": "Locale",
-   "regione": "Calabria",
-   "provincia": "Crotone",
-   "note": "",
-   "viaggio": "",
-   "giorni": []
-  },
-  {
-   "inizio": "2026-12-14",
-   "fine": "2026-12-14",
-   "sindacati": "OSR/OSP FAISA-CISAL",
-   "settore": "Trasporto pubblico locale",
-   "categoria": "PERSONALE SOC. FASA DI RENDE (CS)",
-   "modalita": "4 ORE: DALLE 10.59 ALLE 14.59",
-   "rilevanza": "Locale",
-   "regione": "Calabria",
-   "provincia": "Cosenza",
-   "note": "",
-   "viaggio": "",
-   "giorni": []
-  },
   {
    "inizio": "2026-12-14",
    "fine": "2026-12-15",
@@ -549,6 +493,23 @@
    "giorni": []
   },
   {
+   "inizio": "2027-01-19",
+   "fine": "2027-01-20",
+   "sindacati": "CUB TRASPORTI/SGB FERROVIE",
+   "settore": "Plurisettoriale",
+   "categoria": "PERSONALE IMPRESE CHE SVOLGONO ATTIVITA' FERROVIARIA",
+   "modalita": "SETTORE FERROVIARIO, TRASPORTO MERCI SU ROTAIA 24 ORE: DALLE 21.00 DEL 19/1 ALLE 20.59 DEL 20/1; *TPL: INTERA PRESTAZIONE DEL 20/1",
+   "rilevanza": "Nazionale",
+   "regione": "Italia",
+   "provincia": "Tutte",
+   "note": "*PER TPL SOCC. FER. SUD EST, SAD, TRENTINO TRASP., FER. UDINE C., SIST. TERRITORIALI, TFT, FERROTRAMVIARIA, FER.ADR. SANGRITANA-TUA, EAV, FER. GARGANO, FER. CALABRIA",
+   "viaggio": "treni",
+   "giorni": [
+    "2027-01-19",
+    "2027-01-20"
+   ]
+  },
+  {
    "inizio": "2027-01-20",
    "fine": "2027-01-20",
    "sindacati": "OSR FILT-CGIL/FIT-CISL/UILT-UIL/UGL/FAST/ORSA FERROVIE",
@@ -563,21 +524,18 @@
    "giorni": []
   },
   {
-   "inizio": "2027-01-21",
+   "inizio": "2027-01-22",
    "fine": "2027-01-22",
-   "sindacati": "CUB TRASPORTI/SGB FERROVIE",
-   "settore": "Plurisettoriale",
-   "categoria": "PERSONALE IMPRESE CHE SVOLGONO ATTIVITA' FERROVIARIA",
-   "modalita": "SETTORE FERROVIARIO, TRASPORTO MERCI SU ROTAIA 24 ORE: DALLE 21.00 DEL 21/1 ALLE 20.59 DEL 22/1; *TPL: INTERA PRESTAZIONE DEL 22/1",
-   "rilevanza": "Nazionale",
-   "regione": "Italia",
+   "sindacati": "OSR FIT-CISL",
+   "settore": "Ferroviario",
+   "categoria": "PERSONALE SOC. RFI SETTORE CIRCOLAZIONE E SETTORE UFFICI REGIONE VENETO",
+   "modalita": "8 ORE: DALLE 9.01 ALLE 17.00",
+   "rilevanza": "Regionale",
+   "regione": "Veneto",
    "provincia": "Tutte",
-   "note": "*PER TPL SOCC. FER. SUD EST, GTT, SAD, TRENTINO TRASP., FER. UDINE C., SIST. TERRITORIALI, TFT, FERROTRAMVIARIA, FER.ADR. SANGRITANA-TUA, EAV, FER. GARGANO, FER. CALABRIA",
-   "viaggio": "treni",
-   "giorni": [
-    "2027-01-21",
-    "2027-01-22"
-   ]
+   "note": "",
+   "viaggio": "",
+   "giorni": []
   },
   {
    "inizio": "2027-01-29",
@@ -608,6 +566,20 @@
    "giorni": [
     "2027-02-01"
    ]
+  },
+  {
+   "inizio": "2027-02-12",
+   "fine": "2027-02-12",
+   "sindacati": "OSR UILT-UIL/ORSA FERROVIE",
+   "settore": "Ferroviario",
+   "categoria": "PERSONALE SOC. RFI STRUTTURA CIRCOLAZIONE E ORARIO AREA ROMA ( COA ROMA ), SALA CIRCOLAZIONE E RETICOLO TERRITORIALE",
+   "modalita": "8 ORE: DALLE 9.01 ALLE 16.59",
+   "rilevanza": "Territoriale",
+   "regione": "Lazio",
+   "provincia": "Roma",
+   "note": "ASTENSIONE DAL LAVORO STRAORDINARIO DALLE 00.01 DEL 29/1 ALLE 23.59 DEL 27/2",
+   "viaggio": "",
+   "giorni": []
   },
   {
    "inizio": "2027-02-12",
