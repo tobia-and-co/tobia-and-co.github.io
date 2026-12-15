@@ -28,7 +28,7 @@
 <script type="text/javascript" src="/mit2/public/js/dataTables.tableTools.min.js"></script>    </head>
     <body>
         <script type="text/javascript">
-    dataOdierna="14/12/2026";
+    dataOdierna="15/12/2026";
         jQuery.extend(jQuery.fn.dataTableExt.oSort, {
         "date-euro-pre": function (a) {
             var x;
@@ -278,7 +278,7 @@
     <div class="titleScioperi">
         Prospetto degli scioperi dei trasporti aggiornato alla data: 
         <span class="dataAggiornamentoSciopero">
-            14/12/2026        </span>
+            15/12/2026        </span>
     </div>
 </div>
 <div class="emailTestoScioperi">
@@ -424,118 +424,6 @@
                     </tr>
                 </thead>
                 <tbody>
-                    <tr>
-                        <td class="details-control"></td>
-                        <td>
-                            14/12/2026                        </td>
-                        <td>
-                            14/12/2026                        </td>
-                        <td>
-                            OSR FAST-CONFSAL                        </td>
-                        <td> 
-                            Aereo                        </td>                        
-                        <td> 
-                            PERSONALE SOC. AVIATION SERVICES AEROPORTI DI ROMA FIUMICINO E CIAMPINO                        </td>                        
-                        <td>
-                            24 ORE: DALLE 00.00 ALLE 24.00                        </td>
-                        <td>
-                            Nazionale                        </td>
-                        <td>
-                                                    </td>
-                        <td>
-                            08/10/2026                        </td>
-                        <td>
-                             Italia                        </td>
-                        <td>
-                            Tutte                        </td>
-                        <td>
-08/10/2026 00:02
-                        </td>
-                    </tr>
-                    <tr>
-                        <td class="details-control"></td>
-                        <td>
-                            14/12/2026                        </td>
-                        <td>
-                            14/12/2026                        </td>
-                        <td>
-                            OST FILT-CGIL/UILT-UIL/FAISA-CISAL/UGL-FNA + RSA                        </td>
-                        <td> 
-                            Trasporto pubblico locale                        </td>                        
-                        <td> 
-                            PERSONALE SOCC.AUTOLINEE ROMANO REGIONALI E FRATELLI ROMANO DI CROTONE                        </td>                        
-                        <td>
-                            4 ORE: DALLE 10.59 ALLE 14.59                        </td>
-                        <td>
-                            Locale                        </td>
-                        <td>
-                                                    </td>
-                        <td>
-                            12/11/2026                        </td>
-                        <td>
-                            Calabria                        </td>
-                        <td>
-                            Crotone                        </td>
-                        <td>
-12/11/2026 22:52
-                        </td>
-                    </tr>
-                    <tr>
-                        <td class="details-control"></td>
-                        <td>
-                            14/12/2026                        </td>
-                        <td>
-                            14/12/2026                        </td>
-                        <td>
-                            OSR/OSP FAISA-CISAL                        </td>
-                        <td> 
-                            Trasporto pubblico locale                        </td>                        
-                        <td> 
-                            PERSONALE SOC. FASA DI RENDE (CS)                        </td>                        
-                        <td>
-                            4 ORE: DALLE 10.59 ALLE 14.59                        </td>
-                        <td>
-                            Locale                        </td>
-                        <td>
-                                                    </td>
-                        <td>
-                            14/11/2026                        </td>
-                        <td>
-                            Calabria                        </td>
-                        <td>
-                            Cosenza                        </td>
-                        <td>
-16/11/2026 10:50
-                        </td>
-                    </tr>
-                    <tr>
-                        <td class="details-control"></td>
-                        <td>
-                            14/12/2026                        </td>
-                        <td>
-                            14/12/2026                        </td>
-                        <td>
-                            FAST-CONFSAL                        </td>
-                        <td> 
-                            Aereo                        </td>                        
-                        <td> 
-                            PERSONALE SOC. ADR SECURITY AEROPORTI DI ROMA (FIUMICINO E CIAMPINO)                        </td>                        
-                        <td>
-                            8 ORE: DALLE 10.00 ALLE 18.00                        </td>
-                        <td>
-                            Nazionale                        </td>
-                        <td>
-                                                    </td>
-                        <td>
-                            23/11/2026                        </td>
-                        <td>
-                             Italia                        </td>
-                        <td>
-                            Tutte                        </td>
-                        <td>
-23/11/2026 12:32
-                        </td>
-                    </tr>
                     <tr>
                         <td class="details-control"></td>
                         <td>
@@ -1463,6 +1351,34 @@
                     <tr>
                         <td class="details-control"></td>
                         <td>
+                            19/01/2027                        </td>
+                        <td>
+                            20/01/2027                        </td>
+                        <td>
+                            CUB TRASPORTI/SGB FERROVIE                        </td>
+                        <td> 
+                            Plurisettoriale                        </td>                        
+                        <td> 
+                            PERSONALE IMPRESE CHE SVOLGONO ATTIVITA' FERROVIARIA                        </td>                        
+                        <td>
+                            SETTORE FERROVIARIO, TRASPORTO MERCI SU ROTAIA 24 ORE: DALLE 21.00 DEL 19/1 ALLE 20.59 DEL 20/1; *TPL: INTERA PRESTAZIONE DEL 20/1                        </td>
+                        <td>
+                            Nazionale                        </td>
+                        <td>
+                            *PER TPL SOCC. FER. SUD EST, SAD, TRENTINO TRASP., FER. UDINE C., SIST. TERRITORIALI, TFT, FERROTRAMVIARIA, FER.ADR. SANGRITANA-TUA, EAV, FER. GARGANO, FER. CALABRIA                        </td>
+                        <td>
+                            14/12/2026                        </td>
+                        <td>
+                             Italia                        </td>
+                        <td>
+                            Tutte                        </td>
+                        <td>
+14/12/2026 11:34
+                        </td>
+                    </tr>
+                    <tr>
+                        <td class="details-control"></td>
+                        <td>
                             20/01/2027                        </td>
                         <td>
                             20/01/2027                        </td>
@@ -1491,29 +1407,29 @@
                     <tr>
                         <td class="details-control"></td>
                         <td>
-                            21/01/2027                        </td>
+                            22/01/2027                        </td>
                         <td>
                             22/01/2027                        </td>
                         <td>
-                            CUB TRASPORTI/SGB FERROVIE                        </td>
+                            OSR FIT-CISL                        </td>
                         <td> 
-                            Plurisettoriale                        </td>                        
+                            Ferroviario                        </td>                        
                         <td> 
-                            PERSONALE IMPRESE CHE SVOLGONO ATTIVITA' FERROVIARIA                        </td>                        
+                            PERSONALE SOC. RFI SETTORE CIRCOLAZIONE E SETTORE UFFICI REGIONE VENETO                        </td>                        
                         <td>
-                            SETTORE FERROVIARIO, TRASPORTO MERCI SU ROTAIA 24 ORE: DALLE 21.00 DEL 21/1 ALLE 20.59 DEL 22/1; *TPL: INTERA PRESTAZIONE DEL 22/1                        </td>
+                            8 ORE: DALLE 9.01 ALLE 17.00                        </td>
                         <td>
-                            Nazionale                        </td>
+                            Regionale                        </td>
                         <td>
-                            *PER TPL SOCC. FER. SUD EST, GTT, SAD, TRENTINO TRASP., FER. UDINE C., SIST. TERRITORIALI, TFT, FERROTRAMVIARIA, FER.ADR. SANGRITANA-TUA, EAV, FER. GARGANO, FER. CALABRIA                        </td>
+                                                    </td>
                         <td>
-                            09/12/2026                        </td>
+                            14/12/2026                        </td>
                         <td>
-                             Italia                        </td>
+                            Veneto                        </td>
                         <td>
-                            Tutte                        </td>
+                             Tutte                        </td>
                         <td>
-09/12/2026 21:03
+14/12/2026 13:55
                         </td>
                     </tr>
                     <tr>
@@ -1628,6 +1544,34 @@
 10/12/2026 12:05
                         </td>
                     </tr>
+                    <tr>
+                        <td class="details-control"></td>
+                        <td>
+                            12/02/2027                        </td>
+                        <td>
+                            12/02/2027                        </td>
+                        <td>
+                            OSR UILT-UIL/ORSA FERROVIE                        </td>
+                        <td> 
+                            Ferroviario                        </td>                        
+                        <td> 
+                            PERSONALE SOC. RFI STRUTTURA CIRCOLAZIONE E ORARIO AREA ROMA ( COA ROMA ), SALA CIRCOLAZIONE E RETICOLO TERRITORIALE                        </td>                        
+                        <td>
+                            8 ORE: DALLE 9.01 ALLE 16.59                        </td>
+                        <td>
+                            Territoriale                        </td>
+                        <td>
+                            ASTENSIONE DAL LAVORO STRAORDINARIO DALLE 00.01 DEL 29/1 ALLE 23.59 DEL 27/2                        </td>
+                        <td>
+                            14/12/2026                        </td>
+                        <td>
+                            Lazio                        </td>
+                        <td>
+                            Roma                        </td>
+                        <td>
+14/12/2026 11:54
+                        </td>
+                    </tr>
                 </tbody>
             </table>
         </div>    
@@ -1639,558 +1583,6 @@
         <div class="col-sm-12 " >
             <div class="listaScioperi">
                 <ol>            
-                        <li>
-                            <table class="table-responsive table-bordered table-striped">
-                                <tr>
-                                    <td>
-                                        <span class="eleLblTd">
-                                            Data inizio
-                                        </span>
-                                    </td>
-                                    <td>
-                                        <span class="eleDatoTd">
-                                            14/12/2026                                        </span>                            
-                                    </td>
-                                </tr>
-                                <tr>
-                                    <td>
-                                        <span class="eleLblTd">
-                                            Data fine
-                                        </span>
-                                    </td>
-                                    <td>
-                                        <span class="eleDatoTd">
-                                            14/12/2026                                        </span>                            
-                                    </td>
-                                </tr>
-                                <tr>
-                                    <td>
-                                        <span class="eleLblTd">
-                                            Sindacati
-                                        </span>
-                                    </td>
-                                    <td>
-                                        <span class="eleDatoTd">
-                                            OSR FAST-CONFSAL                                        </span>                            
-                                    </td>
-                                </tr>
-                                <tr>
-                                    <td>
-                                        <span class="eleLblTd">
-                                            Settore dello sciopero:
-                                        </span>
-                                    </td>
-                                    <td>
-                                        <span class="eleDatoTd">
-                                            Aereo                                        </span>
-                                    </td>
-                                </tr>
-                                <tr>
-                                    <td>
-                                        <span class="eleLblTd">
-                                            Categoria dello sciopero:
-                                        </span>
-                                    </td>
-                                    <td>
-                                        <span class="eleDatoTd">
-                                            PERSONALE SOC. AVIATION SERVICES AEROPORTI DI ROMA FIUMICINO E CIAMPINO                                        </span>
-                                    </td>
-                                </tr>
-                                <tr>
-                                    <td>
-                                        <span class="eleLblTd">
-                                            Modalità dello sciopero:
-                                        </span>
-                                    </td>
-                                    <td>
-                                        <span class="eleDatoTd">
-                                            24 ORE: DALLE 00.00 ALLE 24.00                                        </span>
-                                    </td>
-                                </tr>
-                                <tr>
-                                    <td>
-                                        <span class="eleLblTd">
-                                            Rilevanza dello sciopero:
-                                        </span>
-                                    </td>
-                                    <td>
-                                        <span class="eleDatoTd">
-                                            Nazionale                                        </span>
-                                    </td>
-                                </tr>
-                                <tr>
-                                    <td>
-                                        <span class="eleLblTd">
-                                            Note:
-                                        </span>
-                                    </td>
-                                    <td>
-                                        <span class="eleDatoTd">
-                                                                                    </span>
-                                    </td>
-                                </tr>
-                                <tr>
-                                    <td>
-                                        <span class="eleLblTd">
-                                            Data proclamazione
-                                        </span>
-                                    </td>
-                                    <td>
-                                        <span class="eleDatoTd">
-                                            08/10/2026                                        </span>                            
-                                    </td>
-                                </tr>
-                                <tr>
-                                    <td>
-                                        <span class="eleLblTd">
-                                            Regione:
-                                        </span>
-                                    </td>
-                                    <td>
-                                        <span class="eleDatoTd">
-                                             Italia                                        </span>
-                                    </td>
-                                </tr>
-                                <tr>
-                                    <td>
-                                        <span class="eleLblTd">
-                                            Provincia:
-                                        </span>
-                                    </td>
-                                    <td>
-                                        <span class="eleDatoTd">
-                                            Tutte                                        </span>
-                                    </td>
-                                </tr>
-                                <tr>
-                                    <td>
-                                        <span class="eleLblTd">
-                                            Data ricezione:
-                                        </span>
-                                    </td>
-                                    <td>
-                                                            
-                                            <span class="eleDatoTd">                                                                          
-                                                08/10/2026 00:00                                            </span>
-                                        
-                                    </td>
-                                </tr>
-                            </table>
-                        </li>                                            
-                        <li>
-                            <table class="table-responsive table-bordered table-striped">
-                                <tr>
-                                    <td>
-                                        <span class="eleLblTd">
-                                            Data inizio
-                                        </span>
-                                    </td>
-                                    <td>
-                                        <span class="eleDatoTd">
-                                            14/12/2026                                        </span>                            
-                                    </td>
-                                </tr>
-                                <tr>
-                                    <td>
-                                        <span class="eleLblTd">
-                                            Data fine
-                                        </span>
-                                    </td>
-                                    <td>
-                                        <span class="eleDatoTd">
-                                            14/12/2026                                        </span>                            
-                                    </td>
-                                </tr>
-                                <tr>
-                                    <td>
-                                        <span class="eleLblTd">
-                                            Sindacati
-                                        </span>
-                                    </td>
-                                    <td>
-                                        <span class="eleDatoTd">
-                                            OST FILT-CGIL/UILT-UIL/FAISA-CISAL/UGL-FNA + RSA                                        </span>                            
-                                    </td>
-                                </tr>
-                                <tr>
-                                    <td>
-                                        <span class="eleLblTd">
-                                            Settore dello sciopero:
-                                        </span>
-                                    </td>
-                                    <td>
-                                        <span class="eleDatoTd">
-                                            Trasporto pubblico locale                                        </span>
-                                    </td>
-                                </tr>
-                                <tr>
-                                    <td>
-                                        <span class="eleLblTd">
-                                            Categoria dello sciopero:
-                                        </span>
-                                    </td>
-                                    <td>
-                                        <span class="eleDatoTd">
-                                            PERSONALE SOCC.AUTOLINEE ROMANO REGIONALI E FRATELLI ROMANO DI CROTONE                                        </span>
-                                    </td>
-                                </tr>
-                                <tr>
-                                    <td>
-                                        <span class="eleLblTd">
-                                            Modalità dello sciopero:
-                                        </span>
-                                    </td>
-                                    <td>
-                                        <span class="eleDatoTd">
-                                            4 ORE: DALLE 10.59 ALLE 14.59                                        </span>
-                                    </td>
-                                </tr>
-                                <tr>
-                                    <td>
-                                        <span class="eleLblTd">
-                                            Rilevanza dello sciopero:
-                                        </span>
-                                    </td>
-                                    <td>
-                                        <span class="eleDatoTd">
-                                            Locale                                        </span>
-                                    </td>
-                                </tr>
-                                <tr>
-                                    <td>
-                                        <span class="eleLblTd">
-                                            Note:
-                                        </span>
-                                    </td>
-                                    <td>
-                                        <span class="eleDatoTd">
-                                                                                    </span>
-                                    </td>
-                                </tr>
-                                <tr>
-                                    <td>
-                                        <span class="eleLblTd">
-                                            Data proclamazione
-                                        </span>
-                                    </td>
-                                    <td>
-                                        <span class="eleDatoTd">
-                                            12/11/2026                                        </span>                            
-                                    </td>
-                                </tr>
-                                <tr>
-                                    <td>
-                                        <span class="eleLblTd">
-                                            Regione:
-                                        </span>
-                                    </td>
-                                    <td>
-                                        <span class="eleDatoTd">
-                                            Calabria                                        </span>
-                                    </td>
-                                </tr>
-                                <tr>
-                                    <td>
-                                        <span class="eleLblTd">
-                                            Provincia:
-                                        </span>
-                                    </td>
-                                    <td>
-                                        <span class="eleDatoTd">
-                                            Crotone                                        </span>
-                                    </td>
-                                </tr>
-                                <tr>
-                                    <td>
-                                        <span class="eleLblTd">
-                                            Data ricezione:
-                                        </span>
-                                    </td>
-                                    <td>
-                                                            
-                                            <span class="eleDatoTd">                                                                          
-                                                12/11/2026 22:00                                            </span>
-                                        
-                                    </td>
-                                </tr>
-                            </table>
-                        </li>                                            
-                        <li>
-                            <table class="table-responsive table-bordered table-striped">
-                                <tr>
-                                    <td>
-                                        <span class="eleLblTd">
-                                            Data inizio
-                                        </span>
-                                    </td>
-                                    <td>
-                                        <span class="eleDatoTd">
-                                            14/12/2026                                        </span>                            
-                                    </td>
-                                </tr>
-                                <tr>
-                                    <td>
-                                        <span class="eleLblTd">
-                                            Data fine
-                                        </span>
-                                    </td>
-                                    <td>
-                                        <span class="eleDatoTd">
-                                            14/12/2026                                        </span>                            
-                                    </td>
-                                </tr>
-                                <tr>
-                                    <td>
-                                        <span class="eleLblTd">
-                                            Sindacati
-                                        </span>
-                                    </td>
-                                    <td>
-                                        <span class="eleDatoTd">
-                                            OSR/OSP FAISA-CISAL                                        </span>                            
-                                    </td>
-                                </tr>
-                                <tr>
-                                    <td>
-                                        <span class="eleLblTd">
-                                            Settore dello sciopero:
-                                        </span>
-                                    </td>
-                                    <td>
-                                        <span class="eleDatoTd">
-                                            Trasporto pubblico locale                                        </span>
-                                    </td>
-                                </tr>
-                                <tr>
-                                    <td>
-                                        <span class="eleLblTd">
-                                            Categoria dello sciopero:
-                                        </span>
-                                    </td>
-                                    <td>
-                                        <span class="eleDatoTd">
-                                            PERSONALE SOC. FASA DI RENDE (CS)                                        </span>
-                                    </td>
-                                </tr>
-                                <tr>
-                                    <td>
-                                        <span class="eleLblTd">
-                                            Modalità dello sciopero:
-                                        </span>
-                                    </td>
-                                    <td>
-                                        <span class="eleDatoTd">
-                                            4 ORE: DALLE 10.59 ALLE 14.59                                        </span>
-                                    </td>
-                                </tr>
-                                <tr>
-                                    <td>
-                                        <span class="eleLblTd">
-                                            Rilevanza dello sciopero:
-                                        </span>
-                                    </td>
-                                    <td>
-                                        <span class="eleDatoTd">
-                                            Locale                                        </span>
-                                    </td>
-                                </tr>
-                                <tr>
-                                    <td>
-                                        <span class="eleLblTd">
-                                            Note:
-                                        </span>
-                                    </td>
-                                    <td>
-                                        <span class="eleDatoTd">
-                                                                                    </span>
-                                    </td>
-                                </tr>
-                                <tr>
-                                    <td>
-                                        <span class="eleLblTd">
-                                            Data proclamazione
-                                        </span>
-                                    </td>
-                                    <td>
-                                        <span class="eleDatoTd">
-                                            14/11/2026                                        </span>                            
-                                    </td>
-                                </tr>
-                                <tr>
-                                    <td>
-                                        <span class="eleLblTd">
-                                            Regione:
-                                        </span>
-                                    </td>
-                                    <td>
-                                        <span class="eleDatoTd">
-                                            Calabria                                        </span>
-                                    </td>
-                                </tr>
-                                <tr>
-                                    <td>
-                                        <span class="eleLblTd">
-                                            Provincia:
-                                        </span>
-                                    </td>
-                                    <td>
-                                        <span class="eleDatoTd">
-                                            Cosenza                                        </span>
-                                    </td>
-                                </tr>
-                                <tr>
-                                    <td>
-                                        <span class="eleLblTd">
-                                            Data ricezione:
-                                        </span>
-                                    </td>
-                                    <td>
-                                                            
-                                            <span class="eleDatoTd">                                                                          
-                                                16/11/2026 10:00                                            </span>
-                                        
-                                    </td>
-                                </tr>
-                            </table>
-                        </li>                                            
-                        <li>
-                            <table class="table-responsive table-bordered table-striped">
-                                <tr>
-                                    <td>
-                                        <span class="eleLblTd">
-                                            Data inizio
-                                        </span>
-                                    </td>
-                                    <td>
-                                        <span class="eleDatoTd">
-                                            14/12/2026                                        </span>                            
-                                    </td>
-                                </tr>
-                                <tr>
-                                    <td>
-                                        <span class="eleLblTd">
-                                            Data fine
-                                        </span>
-                                    </td>
-                                    <td>
-                                        <span class="eleDatoTd">
-                                            14/12/2026                                        </span>                            
-                                    </td>
-                                </tr>
-                                <tr>
-                                    <td>
-                                        <span class="eleLblTd">
-                                            Sindacati
-                                        </span>
-                                    </td>
-                                    <td>
-                                        <span class="eleDatoTd">
-                                            FAST-CONFSAL                                        </span>                            
-                                    </td>
-                                </tr>
-                                <tr>
-                                    <td>
-                                        <span class="eleLblTd">
-                                            Settore dello sciopero:
-                                        </span>
-                                    </td>
-                                    <td>
-                                        <span class="eleDatoTd">
-                                            Aereo                                        </span>
-                                    </td>
-                                </tr>
-                                <tr>
-                                    <td>
-                                        <span class="eleLblTd">
-                                            Categoria dello sciopero:
-                                        </span>
-                                    </td>
-                                    <td>
-                                        <span class="eleDatoTd">
-                                            PERSONALE SOC. ADR SECURITY AEROPORTI DI ROMA (FIUMICINO E CIAMPINO)                                        </span>
-                                    </td>
-                                </tr>
-                                <tr>
-                                    <td>
-                                        <span class="eleLblTd">
-                                            Modalità dello sciopero:
-                                        </span>
-                                    </td>
-                                    <td>
-                                        <span class="eleDatoTd">
-                                            8 ORE: DALLE 10.00 ALLE 18.00                                        </span>
-                                    </td>
-                                </tr>
-                                <tr>
-                                    <td>
-                                        <span class="eleLblTd">
-                                            Rilevanza dello sciopero:
-                                        </span>
-                                    </td>
-                                    <td>
-                                        <span class="eleDatoTd">
-                                            Nazionale                                        </span>
-                                    </td>
-                                </tr>
-                                <tr>
-                                    <td>
-                                        <span class="eleLblTd">
-                                            Note:
-                                        </span>
-                                    </td>
-                                    <td>
-                                        <span class="eleDatoTd">
-                                                                                    </span>
-                                    </td>
-                                </tr>
-                                <tr>
-                                    <td>
-                                        <span class="eleLblTd">
-                                            Data proclamazione
-                                        </span>
-                                    </td>
-                                    <td>
-                                        <span class="eleDatoTd">
-                                            23/11/2026                                        </span>                            
-                                    </td>
-                                </tr>
-                                <tr>
-                                    <td>
-                                        <span class="eleLblTd">
-                                            Regione:
-                                        </span>
-                                    </td>
-                                    <td>
-                                        <span class="eleDatoTd">
-                                             Italia                                        </span>
-                                    </td>
-                                </tr>
-                                <tr>
-                                    <td>
-                                        <span class="eleLblTd">
-                                            Provincia:
-                                        </span>
-                                    </td>
-                                    <td>
-                                        <span class="eleDatoTd">
-                                            Tutte                                        </span>
-                                    </td>
-                                </tr>
-                                <tr>
-                                    <td>
-                                        <span class="eleLblTd">
-                                            Data ricezione:
-                                        </span>
-                                    </td>
-                                    <td>
-                                                            
-                                            <span class="eleDatoTd">                                                                          
-                                                23/11/2026 12:00                                            </span>
-                                        
-                                    </td>
-                                </tr>
-                            </table>
-                        </li>                                            
                         <li>
                             <table class="table-responsive table-bordered table-striped">
                                 <tr>
@@ -6755,6 +6147,144 @@
                                     </td>
                                     <td>
                                         <span class="eleDatoTd">
+                                            19/01/2027                                        </span>                            
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <span class="eleLblTd">
+                                            Data fine
+                                        </span>
+                                    </td>
+                                    <td>
+                                        <span class="eleDatoTd">
+                                            20/01/2027                                        </span>                            
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <span class="eleLblTd">
+                                            Sindacati
+                                        </span>
+                                    </td>
+                                    <td>
+                                        <span class="eleDatoTd">
+                                            CUB TRASPORTI/SGB FERROVIE                                        </span>                            
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <span class="eleLblTd">
+                                            Settore dello sciopero:
+                                        </span>
+                                    </td>
+                                    <td>
+                                        <span class="eleDatoTd">
+                                            Plurisettoriale                                        </span>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <span class="eleLblTd">
+                                            Categoria dello sciopero:
+                                        </span>
+                                    </td>
+                                    <td>
+                                        <span class="eleDatoTd">
+                                            PERSONALE IMPRESE CHE SVOLGONO ATTIVITA' FERROVIARIA                                        </span>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <span class="eleLblTd">
+                                            Modalità dello sciopero:
+                                        </span>
+                                    </td>
+                                    <td>
+                                        <span class="eleDatoTd">
+                                            SETTORE FERROVIARIO, TRASPORTO MERCI SU ROTAIA 24 ORE: DALLE 21.00 DEL 19/1 ALLE 20.59 DEL 20/1; *TPL: INTERA PRESTAZIONE DEL 20/1                                        </span>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <span class="eleLblTd">
+                                            Rilevanza dello sciopero:
+                                        </span>
+                                    </td>
+                                    <td>
+                                        <span class="eleDatoTd">
+                                            Nazionale                                        </span>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <span class="eleLblTd">
+                                            Note:
+                                        </span>
+                                    </td>
+                                    <td>
+                                        <span class="eleDatoTd">
+                                            *PER TPL SOCC. FER. SUD EST, SAD, TRENTINO TRASP., FER. UDINE C., SIST. TERRITORIALI, TFT, FERROTRAMVIARIA, FER.ADR. SANGRITANA-TUA, EAV, FER. GARGANO, FER. CALABRIA                                        </span>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <span class="eleLblTd">
+                                            Data proclamazione
+                                        </span>
+                                    </td>
+                                    <td>
+                                        <span class="eleDatoTd">
+                                            14/12/2026                                        </span>                            
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <span class="eleLblTd">
+                                            Regione:
+                                        </span>
+                                    </td>
+                                    <td>
+                                        <span class="eleDatoTd">
+                                             Italia                                        </span>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <span class="eleLblTd">
+                                            Provincia:
+                                        </span>
+                                    </td>
+                                    <td>
+                                        <span class="eleDatoTd">
+                                            Tutte                                        </span>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <span class="eleLblTd">
+                                            Data ricezione:
+                                        </span>
+                                    </td>
+                                    <td>
+                                                            
+                                            <span class="eleDatoTd">                                                                          
+                                                14/12/2026 11:00                                            </span>
+                                        
+                                    </td>
+                                </tr>
+                            </table>
+                        </li>                                            
+                        <li>
+                            <table class="table-responsive table-bordered table-striped">
+                                <tr>
+                                    <td>
+                                        <span class="eleLblTd">
+                                            Data inizio
+                                        </span>
+                                    </td>
+                                    <td>
+                                        <span class="eleDatoTd">
                                             20/01/2027                                        </span>                            
                                     </td>
                                 </tr>
@@ -6893,7 +6423,7 @@
                                     </td>
                                     <td>
                                         <span class="eleDatoTd">
-                                            21/01/2027                                        </span>                            
+                                            22/01/2027                                        </span>                            
                                     </td>
                                 </tr>
                                 <tr>
@@ -6915,7 +6445,7 @@
                                     </td>
                                     <td>
                                         <span class="eleDatoTd">
-                                            CUB TRASPORTI/SGB FERROVIE                                        </span>                            
+                                            OSR FIT-CISL                                        </span>                            
                                     </td>
                                 </tr>
                                 <tr>
@@ -6926,7 +6456,7 @@
                                     </td>
                                     <td>
                                         <span class="eleDatoTd">
-                                            Plurisettoriale                                        </span>
+                                            Ferroviario                                        </span>
                                     </td>
                                 </tr>
                                 <tr>
@@ -6937,7 +6467,7 @@
                                     </td>
                                     <td>
                                         <span class="eleDatoTd">
-                                            PERSONALE IMPRESE CHE SVOLGONO ATTIVITA' FERROVIARIA                                        </span>
+                                            PERSONALE SOC. RFI SETTORE CIRCOLAZIONE E SETTORE UFFICI REGIONE VENETO                                        </span>
                                     </td>
                                 </tr>
                                 <tr>
@@ -6948,7 +6478,7 @@
                                     </td>
                                     <td>
                                         <span class="eleDatoTd">
-                                            SETTORE FERROVIARIO, TRASPORTO MERCI SU ROTAIA 24 ORE: DALLE 21.00 DEL 21/1 ALLE 20.59 DEL 22/1; *TPL: INTERA PRESTAZIONE DEL 22/1                                        </span>
+                                            8 ORE: DALLE 9.01 ALLE 17.00                                        </span>
                                     </td>
                                 </tr>
                                 <tr>
@@ -6959,7 +6489,7 @@
                                     </td>
                                     <td>
                                         <span class="eleDatoTd">
-                                            Nazionale                                        </span>
+                                            Regionale                                        </span>
                                     </td>
                                 </tr>
                                 <tr>
@@ -6970,7 +6500,7 @@
                                     </td>
                                     <td>
                                         <span class="eleDatoTd">
-                                            *PER TPL SOCC. FER. SUD EST, GTT, SAD, TRENTINO TRASP., FER. UDINE C., SIST. TERRITORIALI, TFT, FERROTRAMVIARIA, FER.ADR. SANGRITANA-TUA, EAV, FER. GARGANO, FER. CALABRIA                                        </span>
+                                                                                    </span>
                                     </td>
                                 </tr>
                                 <tr>
@@ -6981,7 +6511,7 @@
                                     </td>
                                     <td>
                                         <span class="eleDatoTd">
-                                            09/12/2026                                        </span>                            
+                                            14/12/2026                                        </span>                            
                                     </td>
                                 </tr>
                                 <tr>
@@ -6992,7 +6522,7 @@
                                     </td>
                                     <td>
                                         <span class="eleDatoTd">
-                                             Italia                                        </span>
+                                            Veneto                                        </span>
                                     </td>
                                 </tr>
                                 <tr>
@@ -7003,7 +6533,7 @@
                                     </td>
                                     <td>
                                         <span class="eleDatoTd">
-                                            Tutte                                        </span>
+                                             Tutte                                        </span>
                                     </td>
                                 </tr>
                                 <tr>
@@ -7015,7 +6545,7 @@
                                     <td>
                                                             
                                             <span class="eleDatoTd">                                                                          
-                                                09/12/2026 21:00                                            </span>
+                                                14/12/2026 13:00                                            </span>
                                         
                                     </td>
                                 </tr>
@@ -7568,6 +7098,144 @@
                                                             
                                             <span class="eleDatoTd">                                                                          
                                                 10/12/2026 12:00                                            </span>
+                                        
+                                    </td>
+                                </tr>
+                            </table>
+                        </li>                                            
+                        <li>
+                            <table class="table-responsive table-bordered table-striped">
+                                <tr>
+                                    <td>
+                                        <span class="eleLblTd">
+                                            Data inizio
+                                        </span>
+                                    </td>
+                                    <td>
+                                        <span class="eleDatoTd">
+                                            12/02/2027                                        </span>                            
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <span class="eleLblTd">
+                                            Data fine
+                                        </span>
+                                    </td>
+                                    <td>
+                                        <span class="eleDatoTd">
+                                            12/02/2027                                        </span>                            
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <span class="eleLblTd">
+                                            Sindacati
+                                        </span>
+                                    </td>
+                                    <td>
+                                        <span class="eleDatoTd">
+                                            OSR UILT-UIL/ORSA FERROVIE                                        </span>                            
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <span class="eleLblTd">
+                                            Settore dello sciopero:
+                                        </span>
+                                    </td>
+                                    <td>
+                                        <span class="eleDatoTd">
+                                            Ferroviario                                        </span>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <span class="eleLblTd">
+                                            Categoria dello sciopero:
+                                        </span>
+                                    </td>
+                                    <td>
+                                        <span class="eleDatoTd">
+                                            PERSONALE SOC. RFI STRUTTURA CIRCOLAZIONE E ORARIO AREA ROMA ( COA ROMA ), SALA CIRCOLAZIONE E RETICOLO TERRITORIALE                                        </span>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <span class="eleLblTd">
+                                            Modalità dello sciopero:
+                                        </span>
+                                    </td>
+                                    <td>
+                                        <span class="eleDatoTd">
+                                            8 ORE: DALLE 9.01 ALLE 16.59                                        </span>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <span class="eleLblTd">
+                                            Rilevanza dello sciopero:
+                                        </span>
+                                    </td>
+                                    <td>
+                                        <span class="eleDatoTd">
+                                            Territoriale                                        </span>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <span class="eleLblTd">
+                                            Note:
+                                        </span>
+                                    </td>
+                                    <td>
+                                        <span class="eleDatoTd">
+                                            ASTENSIONE DAL LAVORO STRAORDINARIO DALLE 00.01 DEL 29/1 ALLE 23.59 DEL 27/2                                        </span>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <span class="eleLblTd">
+                                            Data proclamazione
+                                        </span>
+                                    </td>
+                                    <td>
+                                        <span class="eleDatoTd">
+                                            14/12/2026                                        </span>                            
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <span class="eleLblTd">
+                                            Regione:
+                                        </span>
+                                    </td>
+                                    <td>
+                                        <span class="eleDatoTd">
+                                            Lazio                                        </span>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <span class="eleLblTd">
+                                            Provincia:
+                                        </span>
+                                    </td>
+                                    <td>
+                                        <span class="eleDatoTd">
+                                            Roma                                        </span>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <span class="eleLblTd">
+                                            Data ricezione:
+                                        </span>
+                                    </td>
+                                    <td>
+                                                            
+                                            <span class="eleDatoTd">                                                                          
+                                                14/12/2026 11:00                                            </span>
                                         
                                     </td>
                                 </tr>
