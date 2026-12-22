@@ -57,9 +57,7 @@
    "provincia": "Tutte",
    "note": "",
    "viaggio": "aerei",
-   "giorni": [
-    "2026-12-16"
-   ]
+   "giorni": []
   },
   {
    "inizio": "2026-12-16",
@@ -73,9 +71,7 @@
    "provincia": "Tutte",
    "note": "",
    "viaggio": "treni",
-   "giorni": [
-    "2026-12-16"
-   ]
+   "giorni": []
   },
   {
    "inizio": "2026-12-16",
@@ -89,9 +85,7 @@
    "provincia": "Tutte",
    "note": "",
    "viaggio": "treni",
-   "giorni": [
-    "2026-12-16"
-   ]
+   "giorni": []
   },
   {
    "inizio": "2026-12-16",
@@ -189,10 +183,7 @@
    "provincia": "Tutte",
    "note": "",
    "viaggio": "treni",
-   "giorni": [
-    "2026-12-16",
-    "2026-12-17"
-   ]
+   "giorni": []
   },
   {
    "inizio": "2026-12-18",

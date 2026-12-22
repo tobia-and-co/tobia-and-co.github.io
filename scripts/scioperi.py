@@ -44,6 +44,8 @@ m_oggi = re.search(r'dataOdierna="(\d{2}/\d{2}/\d{4})"', testo)
 oggi = datetime.date.today()
 aggiornato = data(m_oggi[1]) if m_oggi and data(m_oggi[1]) else oggi
 
+FERMI = (oggi - aggiornato).days > 3   # il Ministero non risponde da giorni: lo diciamo in pagina
+
 scioperi = []
 for riga in re.findall(r"<tr>(.*?)</tr>", testo[a:b], re.S):
     c = [pulisci(x) for x in re.findall(r"<td[^>]*>(.*?)</td>", riga, re.S)]
@@ -164,6 +166,8 @@ def pagina(t, g, lista):
     ic = CONFIG[t]["icona"]
     schede = "\n".join(scheda(s) for s in lista[:15])
     lead = f"Il <b>{e(ds)}</b> ({e(GIORNI[g.weekday()])}) {"è" if n == 1 else "sono"} in programma {quanti}, secondo il calendario ufficiale del Ministero delle Infrastrutture e dei Trasporti. Qui sotto trovi orari e chi sciopera, e cosa ti spetta se il tuo viaggio salta."
+    if FERMI:
+        lead += f" <b>Attenzione:</b> il calendario del Ministero non si aggiorna dal {it(aggiornato)}: controlla sulla fonte ufficiale che lo sciopero sia confermato."
     prima = lista[0]["modalita"]
     if n == 1 and prima:
         lead += f" Orari indicati: <b>{e(prima)}</b>."

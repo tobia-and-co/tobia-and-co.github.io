@@ -44,6 +44,7 @@
       if (!giorni.length) { var v = document.createElement('li'); v.textContent = 'Nessuno sciopero in programma nei dati del Ministero.'; ul.appendChild(v); }
       var f = document.getElementById('prossimi-fonte');
       f.textContent = 'Fonte: ' + d.fonte + ', dati aggiornati al ' + fmt(d.aggiornato) + '.';
+      if ((oggi - new Date(d.aggiornato)) / 864e5 > 4) f.textContent += ' ⚠️ Il calendario non si aggiorna da qualche giorno: potrebbero mancare scioperi nuovi, controlla sul sito del Ministero.';
       document.getElementById('prossimi').hidden = false;
     }).catch(function () {});
   })();
