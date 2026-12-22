@@ -5,25 +5,25 @@
  "aggiornato": "2026-12-22",
  "oggi": {
   "data": "2026-12-22",
-  "visite_totali": 2708,
+  "visite_totali": 2754,
   "canali": {
-   "diretto": 2572,
-   "motori_ricerca": 3,
+   "diretto": 2617,
+   "motori_ricerca": 4,
    "assistenti_ai": 0,
    "altri_siti_social": 6,
    "vecchio_indirizzo": 24
   },
   "pagine": {
-   "home": 106,
+   "home": 108,
    "squadra": 21,
    "diario": 20,
    "carburante": 6,
-   "carburante-pagine": 117,
-   "farmaci-pagine": 379,
+   "carburante-pagine": 118,
+   "farmaci-pagine": 405,
    "carenti-pagine": 1514,
    "voli": 9,
-   "tratte": 260,
-   "compagnie": 46,
+   "tratte": 265,
+   "compagnie": 47,
    "en": 0,
    "guide": 2,
    "budget-2027": 2,
@@ -32,7 +32,7 @@
    "bolletta": 2,
    "treno": 5,
    "multe": 4,
-   "mutuo": 2,
+   "mutuo": 3,
    "bollo": 5
   },
   "interessati": {
@@ -43,7 +43,7 @@
    "budget-2027": 1
   },
   "ingressi": {
-   "org-home": 3,
+   "org-home": 4,
    "ref-home": 12,
    "ref-voli": 1,
    "ref-tratte": 1,
@@ -82,7 +82,7 @@
   },
   "percorsi": {
    "voli_airhelp": {
-    "visite": 355,
+    "visite": 362,
     "calcoli": 4,
     "clic_airhelp": 0
    },
@@ -639,9 +639,9 @@
   },
   {
    "data": "2026-12-22",
-   "visite_totali": 2708,
-   "canale_diretto": 2572,
-   "canale_motori_ricerca": 3,
+   "visite_totali": 2754,
+   "canale_diretto": 2617,
+   "canale_motori_ricerca": 4,
    "canale_assistenti_ai": 0,
    "canale_altri_siti_social": 6,
    "canale_vecchio_indirizzo": 24,

@@ -8,12 +8,10 @@
       "eth": 0.0
     },
     "polygon": {
-      "usdc": 0.0,
-      "pol": 0.0
+      "errore": "HTTP Error 403: Forbidden"
     },
     "ethereum": {
-      "usdc": 0.0,
-      "eth": 0.0
+      "errore": "HTTP Error 403: Forbidden"
     }
   }
 }
