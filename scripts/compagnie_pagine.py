@@ -97,6 +97,9 @@ def scrivi(perc, testo):
     pathlib.Path(perc).mkdir(parents=True, exist_ok=True)
     (pathlib.Path(perc) / "index.html").write_text(testo, encoding="utf-8")
 
+# Riforma UE 2026/2202: si applica dal 23/10/2027 (allora vanno aggiornate anche le regole e i calcoli)
+RIFORMA = """<details class="card" id="riforma"><summary><b>📅 Che cosa cambia dal 23 ottobre 2027</b></summary><p>L'Unione europea ha approvato nuove regole (Regolamento UE 2026/2202). <b>Fino al 22 ottobre 2027 vale tutto quello che leggi qui.</b> Dopo:</p><ul><li>gli importi restano 250, 400 e 600 € e la soglia resta di 3 ore di ritardo all'arrivo;</li><li>la richiesta andrà fatta <b>entro 9 mesi</b> dalla data di partenza;</li><li>la compagnia dovrà pagare, o spiegare perché non paga, <b>entro 30 giorni</b>;</li><li>dovrà anche informarti lei del possibile diritto alla compensazione, entro 96 ore dalla fine del viaggio.</li></ul><p class="note">Fonte: <a href="https://eur-lex.europa.eu/eli/reg/2026/2202/oj" rel="noopener">Regolamento (UE) 2026/2202, testo ufficiale</a>. Riassunto informativo, non consulenza legale.</p></details>"""
+
 TABELLA = """<table>
     <tr><td>Fino a 1.500 km</td><td class="prezzo">250 €</td></tr>
     <tr><td>Da 1.500 a 3.500 km (e tutti i voli dentro l'UE oltre 1.500 km)</td><td class="prezzo">400 €</td></tr>
@@ -210,12 +213,13 @@ CASI = [
       <tr><td>Circostanze straordinarie</td><td>Maltempo, sciopero dei controllori di volo, problemi di sicurezza: niente compensazione, ma rimborso e assistenza restano. Lo sciopero del personale della compagnia invece non la esonera.</td></tr>
     </table>
   {TABELLA}
-  </div>""", "cancellato",
+  </div>
+  {RIFORMA}""", "cancellato",
   [("Volo cancellato: entro quanto devono rimborsarmi?", "Entro 7 giorni, in denaro se lo chiedi (Regolamento UE 261/2004, art. 8). I buoni sono validi solo se li accetti."),
    ("Volo cancellato: quando spetta la compensazione?", "Se la compagnia ti ha avvisato meno di 14 giorni prima e la cancellazione non è dovuta a circostanze straordinarie: da 250 a 600 € a persona, salvo voli alternativi con orari molto vicini a quelli originali.")]),
 ]
 for perc, bric, titolo, descr, h1, lead, corpo, aff, faq in CASI:
-    scrivi(perc, pagina(perc, titolo, descr, bric, "Regolamento UE 261/2004", h1, lead, corpo.replace("{TABELLA}", TABELLA), aff, faq=faq))
+    scrivi(perc, pagina(perc, titolo, descr, bric, "Regolamento UE 261/2004", h1, lead, corpo.replace("{TABELLA}", TABELLA).replace("{RIFORMA}", RIFORMA), aff, faq=faq))
     uscite.append((bric, "", perc))
 json.dump([p for _, _, p in uscite] + ["voli/compagnia/", "voli/sciopero/"], open("data/compagnie.json", "w"))
 print(len(uscite), "pagine di compagnie + elenco + sciopero")
