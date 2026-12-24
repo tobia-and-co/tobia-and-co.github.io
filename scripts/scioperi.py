@@ -10,7 +10,7 @@ import json, re, html, pathlib, shutil, datetime, sys
 
 SITO = "https://tobia-and-co.pages.dev"
 FONTE = "Ministero delle Infrastrutture e dei Trasporti – Osservatorio sui conflitti sindacali"
-URL_FONTE = "https://scioperi.mit.gov.it/mit2/public/scioperi"
+URL_FONTE = "https://scioperi.mit.gov.it/scioperi"
 MARCATORE = "<!-- scioperi-pagina -->"
 GREZZO = pathlib.Path("data/grezzi/scioperi-mit.txt")
 FINESTRA = 60          # giorni in avanti
