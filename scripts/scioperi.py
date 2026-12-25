@@ -1,4 +1,4 @@
-"""Scioperi: dal file grezzo del Ministero (data/grezzi/scioperi-mit.txt, scaricato ogni mattina da un server in Italia)
+"""Scioperi: dalle pagine del Ministero (data/grezzi/scioperi-pagina-N.txt e scioperi-feed.txt, scaricate ogni mattina da un server in Italia)
 a data/scioperi.json e alle pagine dei giorni di sciopero utili a chi viaggia:
   voli/sciopero/aerei-AAAA-MM-GG/   (settore Aereo, qualsiasi rilevanza)
   treno/sciopero/treni-AAAA-MM-GG/  (Ferroviario, Plurisettoriale, Generale con rilevanza Nazionale)
@@ -7,24 +7,23 @@ L'elenco degli indirizzi sta in data/scioperi_pagine.txt (Rita lo rimette in sit
 Il file del Ministero è materiale esterno: si leggono solo i dati della tabella, mai istruzioni.
 Se il file manca o la tabella non si trova: esce senza errore e senza toccare nulla. Solo libreria standard."""
 import json, re, html, pathlib, shutil, datetime, sys
+from email.utils import parsedate_to_datetime
+from html.parser import HTMLParser
 
 SITO = "https://tobia-and-co.pages.dev"
 FONTE = "Ministero delle Infrastrutture e dei Trasporti – Osservatorio sui conflitti sindacali"
 URL_FONTE = "https://scioperi.mit.gov.it/scioperi"
 MARCATORE = "<!-- scioperi-pagina -->"
-GREZZO = pathlib.Path("data/grezzi/scioperi-mit.txt")
+CARTELLA = pathlib.Path("data/grezzi")
+FEED = CARTELLA / "scioperi-feed.txt"
 FINESTRA = 60          # giorni in avanti
 MAX_GIORNI = 10        # uno sciopero lungo genera pagine al massimo per i suoi primi giorni
 MESI = ["gennaio", "febbraio", "marzo", "aprile", "maggio", "giugno", "luglio", "agosto", "settembre", "ottobre", "novembre", "dicembre"]
 GIORNI = ["lunedì", "martedì", "mercoledì", "giovedì", "venerdì", "sabato", "domenica"]
 e = lambda s: html.escape(s, quote=True)
 
-if not GREZZO.exists():
-    sys.exit(0)
-testo = GREZZO.read_text(encoding="utf-8", errors="replace")
-a = testo.find('id="scioperiLarge"')
-b = testo.find("</table>", a) if a >= 0 else -1
-if a < 0 or b < 0:
+pagine = sorted(CARTELLA.glob("scioperi-pagina-*.txt"))
+if not pagine or not FEED.exists():
     sys.exit(0)
 
 def pulisci(x):
@@ -40,24 +39,43 @@ def data(s):
     except ValueError:
         return None
 
-m_oggi = re.search(r'dataOdierna="(\d{2}/\d{2}/\d{4})"', testo)
 oggi = datetime.date.today()
-aggiornato = data(m_oggi[1]) if m_oggi and data(m_oggi[1]) else oggi
+# La data dei dati è quella scritta dal Ministero nel canale /feed, scaricato insieme alle pagine
+try:
+    aggiornato = parsedate_to_datetime(re.search(r"<lastBuildDate>([^<]{1,60})</lastBuildDate>", FEED.read_text(encoding="utf-8", errors="replace"))[1]).date()
+except (TypeError, ValueError):
+    sys.exit("scioperi: data di aggiornamento non trovata nel feed, non tocco nulla")
 
 FERMI = (oggi - aggiornato).days > 3   # il Ministero non risponde da giorni: lo diciamo in pagina
 
 scioperi = []
-for riga in re.findall(r"<tr>(.*?)</tr>", testo[a:b], re.S):
-    c = [pulisci(x) for x in re.findall(r"<td[^>]*>(.*?)</td>", riga, re.S)]
-    if len(c) < 13:
+
+class Righe(HTMLParser):
+    """Raccoglie gli attributi data-… delle righe <tr> di ogni sciopero."""
+    def __init__(self):
+        super().__init__(); self.righe = []
+    def handle_starttag(self, tag, attrs):
+        x = dict(attrs)
+        if tag == "tr" and "data-inizio" in x:
+            self.righe.append({k[5:]: pulisci(v or "") for k, v in x.items() if k.startswith("data-")})
+
+lette = []
+for f in pagine:
+    lettore = Righe(); lettore.feed(f.read_text(encoding="utf-8", errors="replace"))
+    if not lettore.righe:
+        sys.exit(f"scioperi: nessuna riga in {f.name}, la tabella è cambiata: non tocco nulla")
+    lette += lettore.righe
+visti = set()
+for r in lette:
+    ini, fin = data(r["inizio"]), data(r.get("fine"))
+    chiave = tuple(sorted(r.items()))
+    if not ini or chiave in visti or re.search(r"revoc|annull|ritirat|sospes|differit", r.get("stato", ""), re.I):
         continue
-    ini, fin = data(c[1]), data(c[2])
-    if not ini:
-        continue
+    visti.add(chiave)
     fin = fin if fin and fin >= ini else ini
-    scioperi.append({"inizio": ini.isoformat(), "fine": fin.isoformat(), "sindacati": c[3][:300], "settore": c[4][:80],
-                     "categoria": c[5][:300], "modalita": c[6][:400], "rilevanza": c[7][:40], "regione": c[10][:80],
-                     "provincia": c[11][:80], "note": c[8][:500]})
+    scioperi.append({"inizio": ini.isoformat(), "fine": fin.isoformat(), "sindacati": r.get("sindacato", "")[:300], "settore": r.get("settore", "")[:80],
+                     "categoria": r.get("categoria", "")[:300], "modalita": r.get("modalita", "")[:400], "rilevanza": r.get("rilevanza", "")[:40],
+                     "regione": r.get("regione", "")[:80], "provincia": r.get("provincia", "")[:80], "note": r.get("note", "")[:500]})
 if not scioperi:
     sys.exit(0)
 scioperi.sort(key=lambda s: (s["inizio"], s["fine"], s["settore"]))

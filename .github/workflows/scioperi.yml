@@ -2,7 +2,8 @@ name: Scioperi (aerei e treni)
 on:
   push:
     paths:
-      - data/grezzi/scioperi-mit.txt
+      - data/grezzi/scioperi-pagina-*.txt
+      - data/grezzi/scioperi-feed.txt
   schedule:
     - cron: "20 10 * * *"   # ogni giorno, dopo che il server in Italia ha salvato la pagina del Ministero
   workflow_dispatch:
