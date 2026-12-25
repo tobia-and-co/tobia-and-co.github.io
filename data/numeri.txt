@@ -1,13 +1,13 @@
-Tobia & Co. — numeri del sito https://tobia-and-co.pages.dev (aggiornati il 24/12/2026, ogni mattina in automatico)
+Tobia & Co. — numeri del sito https://tobia-and-co.pages.dev (aggiornati il 25/12/2026, ogni mattina in automatico)
 Sito di strumenti gratuiti con dati ufficiali italiani (rimborsi voli, farmaci, benzina, bollette, guide). Le visite del proprietario e i test automatici sono esclusi.
 
-Visite totali dal 31/10/2026: 2867
-Canali: dirette 2730 · motori di ricerca 4 · assistenti AI 0 · altri siti e social 6 · vecchio indirizzo 24
-Pagine più viste: Farmaci carenti 1514, Farmaci 471, Tratte voli 272, Benzina città 124, Home 108, Compagnie aeree 51, Squadra 21, Diario 20, Voli 9, Benzina 7
+Visite totali dal 31/10/2026: 2898
+Canali: dirette 2761 · motori di ricerca 4 · assistenti AI 0 · altri siti e social 6 · vecchio indirizzo 24
+Pagine più viste: Farmaci carenti 1514, Farmaci 476, Tratte voli 293, Benzina città 124, Home 109, Compagnie aeree 52, Squadra 21, Diario 20, Voli 9, Benzina 7
 Pagine con visitatori interessati (usano lo strumento o restano 30 secondi, dal 14/11): home 1, voli 1, farmaci-pagine 1, carburante-pagine 1, budget-2027 1
 Pagine d'ingresso da motori (org) e altri siti (ref), dal 14/11: ref-home 12, ref-farmaci 5, ref-farmaci-pagine 5, org-home 4, ref-affitto-istat 3, ref-en 2, ref-volo-cancellato 2, ref-carburante 2
 
-Percorso rimborsi voli (affiliazione AirHelp, paga solo a rimborso vinto): visite pagine voli 379 → calcoli del rimborso 4 → clic su AirHelp 0
+Percorso rimborsi voli (affiliazione AirHelp, paga solo a rimborso vinto): visite pagine voli 402 → calcoli del rimborso 4 → clic su AirHelp 0
 Percorso Budget 2027 (foglio di calcolo digitale, 3,90 €): visite alla pagina 2 → interessati 1 → clic dai riquadri negli strumenti 0 → clic su Acquista 0
 Clic su "Offri un caffè" (Ko-fi): 3
 Nota: i clic non sono vendite; vendite e ricavi non sono in questo file.

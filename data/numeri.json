@@ -2,28 +2,28 @@
  "versione": 1,
  "sito": "https://tobia-and-co.pages.dev",
  "descrizione": "Contatori pubblici del sito Tobia & Co., aggiornati ogni mattina. Visite del proprietario e test automatici esclusi. I clic non sono vendite; vendite e ricavi non sono inclusi. Valori cumulativi dal 31/10/2026 (canali dall'8/11, interessati e ingressi dal 14/11).",
- "aggiornato": "2026-12-24",
+ "aggiornato": "2026-12-25",
  "oggi": {
-  "data": "2026-12-24",
-  "visite_totali": 2867,
+  "data": "2026-12-25",
+  "visite_totali": 2898,
   "canali": {
-   "diretto": 2730,
+   "diretto": 2761,
    "motori_ricerca": 4,
    "assistenti_ai": 0,
    "altri_siti_social": 6,
    "vecchio_indirizzo": 24
   },
   "pagine": {
-   "home": 108,
+   "home": 109,
    "squadra": 21,
    "diario": 20,
    "carburante": 7,
    "carburante-pagine": 124,
-   "farmaci-pagine": 471,
+   "farmaci-pagine": 476,
    "carenti-pagine": 1514,
    "voli": 9,
-   "tratte": 272,
-   "compagnie": 51,
+   "tratte": 293,
+   "compagnie": 52,
    "en": 0,
    "guide": 3,
    "budget-2027": 2,
@@ -82,7 +82,7 @@
   },
   "percorsi": {
    "voli_airhelp": {
-    "visite": 379,
+    "visite": 402,
     "calcoli": 4,
     "clic_airhelp": 0
    },
@@ -663,6 +663,17 @@
    "data": "2026-12-24",
    "visite_totali": 2867,
    "canale_diretto": 2730,
+   "canale_motori_ricerca": 4,
+   "canale_assistenti_ai": 0,
+   "canale_altri_siti_social": 6,
+   "canale_vecchio_indirizzo": 24,
+   "clic_airhelp": 0,
+   "clic_acquista_budget": 0
+  },
+  {
+   "data": "2026-12-25",
+   "visite_totali": 2898,
+   "canale_diretto": 2761,
    "canale_motori_ricerca": 4,
    "canale_assistenti_ai": 0,
    "canale_altri_siti_social": 6,
