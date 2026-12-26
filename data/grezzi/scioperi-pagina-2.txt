@@ -42,7 +42,7 @@
             <div class="container">
         <div class="row align-items-center justify-content-between mb-4 g-3">
             <div class="col-md-12">
-                <h4>Prospetto degli scioperi dei trasporti aggiornato alla data: 25/12/2026</h4>
+                <h4>Prospetto degli scioperi dei trasporti aggiornato alla data: 26/12/2026</h4>
                 <h6>email (per informazioni: <a href="mailto:osservat.sindacale@mit.gov.it">osservat.sindacale@mit.gov.it</a>)</h6>
                 <h6>Questo prospetto è aggiornato periodicamente dall'osservatorio sui conflitti sindacali e propone gli scioperi del settore trasporti.</h6>
                 <h6><a href="https://scioperi.mit.gov.it/feed" target="_blank">Feed RSS Scioperi</a></h6>
