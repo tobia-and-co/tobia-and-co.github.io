@@ -2,28 +2,28 @@
  "versione": 1,
  "sito": "https://tobia-and-co.pages.dev",
  "descrizione": "Contatori pubblici del sito Tobia & Co., aggiornati ogni mattina. Visite del proprietario e test automatici esclusi. I clic non sono vendite; vendite e ricavi non sono inclusi. Valori cumulativi dal 31/10/2026 (canali dall'8/11, interessati e ingressi dal 14/11).",
- "aggiornato": "2026-12-26",
+ "aggiornato": "2026-12-27",
  "oggi": {
-  "data": "2026-12-26",
-  "visite_totali": 2920,
+  "data": "2026-12-27",
+  "visite_totali": 2952,
   "canali": {
-   "diretto": 2783,
+   "diretto": 2814,
    "motori_ricerca": 4,
    "assistenti_ai": 0,
    "altri_siti_social": 6,
-   "vecchio_indirizzo": 24
+   "vecchio_indirizzo": 25
   },
   "pagine": {
-   "home": 109,
+   "home": 110,
    "squadra": 21,
-   "diario": 20,
+   "diario": 21,
    "carburante": 7,
-   "carburante-pagine": 124,
-   "farmaci-pagine": 488,
+   "carburante-pagine": 125,
+   "farmaci-pagine": 493,
    "carenti-pagine": 1514,
    "voli": 9,
-   "tratte": 294,
-   "compagnie": 55,
+   "tratte": 299,
+   "compagnie": 57,
    "en": 0,
    "guide": 3,
    "budget-2027": 2,
@@ -33,7 +33,7 @@
    "treno": 6,
    "multe": 4,
    "mutuo": 3,
-   "bollo": 5
+   "bollo": 6
   },
   "interessati": {
    "home": 1,
@@ -57,7 +57,7 @@
    "ref-coincidenza-persa": 1,
    "ref-volo-cancellato": 2,
    "ref-farmaci": 5,
-   "ref-farmaci-pagine": 6,
+   "ref-farmaci-pagine": 7,
    "ref-carburante": 2,
    "ref-carburante-pagine": 2,
    "ref-prezzi-medi": 2,
@@ -82,7 +82,7 @@
   },
   "percorsi": {
    "voli_airhelp": {
-    "visite": 408,
+    "visite": 416,
     "calcoli": 4,
     "clic_airhelp": 0
    },
@@ -689,6 +689,17 @@
    "canale_assistenti_ai": 0,
    "canale_altri_siti_social": 6,
    "canale_vecchio_indirizzo": 24,
+   "clic_airhelp": 0,
+   "clic_acquista_budget": 0
+  },
+  {
+   "data": "2026-12-27",
+   "visite_totali": 2952,
+   "canale_diretto": 2814,
+   "canale_motori_ricerca": 4,
+   "canale_assistenti_ai": 0,
+   "canale_altri_siti_social": 6,
+   "canale_vecchio_indirizzo": 25,
    "clic_airhelp": 0,
    "clic_acquista_budget": 0
   }
