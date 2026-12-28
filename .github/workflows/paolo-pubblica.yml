@@ -7,6 +7,11 @@ on:
     - cron: "5 9 * * *"    # dopo i prezzi del mattino di Benny e i conti di Pino
     - cron: "5 13 * * *"
     - cron: "5 16 * * *"   # dopo i cambi BCE di Carlo
+  # GitHub a volte salta gli orari: la pubblicazione parte anche quando arrivano i dati del mattino
+  workflow_run:
+    workflows: ["Benny - prezzi medi", "Scioperi (aerei e treni)"]
+    types: [completed]
+    branches: [main]
   workflow_dispatch:
 permissions:
   contents: write
@@ -16,6 +21,9 @@ jobs:
     if: github.repository == 'tobia-and-co/tobia-and-co.github.io'   # solo sul sito vero, mai nelle copie
     runs-on: ubuntu-latest
     steps:
+      - name: Aspetta che finiscano anche gli altri robottini del mattino
+        if: github.event_name == 'workflow_run'
+        run: sleep 90
       - uses: actions/checkout@v4
       - name: Pubblica solo se l'ultimo salvataggio non è ancora online
         run: |
