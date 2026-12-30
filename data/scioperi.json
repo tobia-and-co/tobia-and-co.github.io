@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-29",
+ "aggiornato": "2026-12-30",
  "fonte": "Ministero delle Infrastrutture e dei Trasporti – Osservatorio sui conflitti sindacali",
  "url": "https://scioperi.mit.gov.it/scioperi",
  "scioperi": [
@@ -129,6 +129,20 @@
    "rilevanza": "Locale",
    "regione": "Puglia",
    "provincia": "Bari",
+   "note": "",
+   "viaggio": "",
+   "giorni": []
+  },
+  {
+   "inizio": "2027-01-11",
+   "fine": "2027-01-11",
+   "sindacati": "OSR USB LAVORO PRIVATO",
+   "settore": "Trasporto pubblico locale",
+   "categoria": "PERSONALE SOC. CSP DI CIVITAVECCHIA (RM)",
+   "modalita": "24 ORE",
+   "rilevanza": "Territoriale",
+   "regione": "Lazio",
+   "provincia": "Roma",
    "note": "",
    "viaggio": "",
    "giorni": []
@@ -377,20 +391,6 @@
    "giorni": []
   },
   {
-   "inizio": "2027-01-29",
-   "fine": "2027-01-29",
-   "sindacati": "OSR FILT-CGIL/FIT-CISL/UILT-UIL/UGL FERROVIERI/FAST-CONFSAL/ORSA FERROVIE",
-   "settore": "Ferroviario",
-   "categoria": "PERSONALE EQUIPAGGI DELLA SOC. TRENITALIA DIREZIONE REGIONALE SICILIA",
-   "modalita": "8 ORE: DALLE 9.01 ALLE 17.00",
-   "rilevanza": "Regionale",
-   "regione": "Sicilia",
-   "provincia": "Tutte",
-   "note": "",
-   "viaggio": "",
-   "giorni": []
-  },
-  {
    "inizio": "2027-02-01",
    "fine": "2027-02-01",
    "sindacati": "USB LAVORO PRIVATO",
@@ -423,6 +423,20 @@
   {
    "inizio": "2027-02-12",
    "fine": "2027-02-12",
+   "sindacati": "OSR FILT-CGIL/FIT-CISL/UILT-UIL/UGL FERROVIERI/FAST-CONFSAL/ORSA FERROVIE",
+   "settore": "Ferroviario",
+   "categoria": "PERSONALE EQUIPAGGI DELLA SOC. TRENITALIA DIREZIONE REGIONALE SICILIA",
+   "modalita": "8 ORE: DALLE 9.01 ALLE 17.00",
+   "rilevanza": "Regionale",
+   "regione": "Sicilia",
+   "provincia": "Tutte",
+   "note": "",
+   "viaggio": "",
+   "giorni": []
+  },
+  {
+   "inizio": "2027-02-12",
+   "fine": "2027-02-12",
    "sindacati": "OSR FILT-CGIL/UILT-UIL/UGL-FNA",
    "settore": "Trasporto pubblico locale",
    "categoria": "PERSONALE DIVISIONE TRASPORTO FERROVIARIO SOC. EAV DI NAPOLI",
@@ -430,6 +444,20 @@
    "rilevanza": "Locale",
    "regione": "Campania",
    "provincia": "Napoli",
+   "note": "",
+   "viaggio": "",
+   "giorni": []
+  },
+  {
+   "inizio": "2027-02-12",
+   "fine": "2027-02-13",
+   "sindacati": "OSR FILT-CGIL",
+   "settore": "Trasporto merci",
+   "categoria": "PERSONALE SOC. SBB CARGO ITALIA",
+   "modalita": "24 ORE: DALLE 18.00 DEL 12/2 ALLE 17.59 DEL 13/2",
+   "rilevanza": "Nazionale",
+   "regione": "Italia",
+   "provincia": "Tutte",
    "note": "",
    "viaggio": "",
    "giorni": []
