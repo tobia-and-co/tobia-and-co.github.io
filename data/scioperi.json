@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-31",
+ "aggiornato": "2027-01-01",
  "fonte": "Ministero delle Infrastrutture e dei Trasporti – Osservatorio sui conflitti sindacali",
  "url": "https://scioperi.mit.gov.it/scioperi",
  "scioperi": [
@@ -60,34 +60,36 @@
    "giorni": []
   },
   {
-   "inizio": "2027-01-10",
+   "inizio": "2027-01-09",
    "fine": "2027-01-10",
    "sindacati": "ASSEMBLEA NAZIONALE LAVORATORI MANUTENZIONE INFRASTRUTTURA RFI",
    "settore": "Ferroviario",
    "categoria": "PERSONALE SOC. RFI IMPIANTI MANUTENZIONE INFRASTRUTTURE",
-   "modalita": "24 ORE",
+   "modalita": "24 ORE: DALLE 21.00 DEL 9/1 ALLE 21.00 DEL 10/1",
    "rilevanza": "Nazionale",
    "regione": "Italia",
    "provincia": "Tutte",
    "note": "",
    "viaggio": "treni",
    "giorni": [
+    "2027-01-09",
     "2027-01-10"
    ]
   },
   {
-   "inizio": "2027-01-10",
+   "inizio": "2027-01-09",
    "fine": "2027-01-10",
    "sindacati": "COBAS LAVORO PRIVATO/COORDINAMENTO FERROVIERI",
    "settore": "Ferroviario",
    "categoria": "PERSONALE SOC. RFI IMPIANTI MANUTENZIONE INFRASTRUTTURE",
-   "modalita": "24 ORE",
+   "modalita": "24 ORE: DALLE 21.00 DEL 9/1 ALLE 21.00 DEL 10/1",
    "rilevanza": "Nazionale",
    "regione": "Italia",
    "provincia": "Tutte",
    "note": "",
    "viaggio": "treni",
    "giorni": [
+    "2027-01-09",
     "2027-01-10"
    ]
   },
